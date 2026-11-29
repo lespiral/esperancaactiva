@@ -1,0 +1,414 @@
+{
+  "slug": "catalunya-nord",
+  "name": "Catalunya Nord",
+  "kind": "territory",
+  "title": "Caminar per Catalunya Nord",
+  "region": "Catalunya Nord (Estat francès)",
+  "summary": "27 rutes des de miradors en 19 municipis.",
+  "intro": "Rutes a peu per fer el temps de reflexió de cada passa, des de miradors.",
+  "zones": {
+    "by": "section",
+    "label": "Vés directament al teu poble",
+    "placeholder": "Tria un poble",
+    "back": "Canvia de poble"
+  },
+  "blocks": [
+    {
+      "course": "mon",
+      "text": "27 rutes curtes (de 1,02 a 1,74 km) que surten d'un mirador. Mira el món des d'on ets, escolta l'àudio, camina i torna al mateix lloc, però des d'un lloc intern diferent, amb una mirada diferent. Els traçats estan reconstruïts sobre OpenStreetMap i encara no s'han revisat a peu: revisa l'estat del camí abans d'anar-hi. Algunes són d'anada i tornada, no circulars; la fitxa de cada ruta ho diu.",
+      "summary": "27 rutes des de miradors",
+      "notice": {
+        "title": "Accessibilitat i seguretat",
+        "html": [
+          "Els traçats estan reconstruïts sobre OpenStreetMap a partir de la ubicació de cada mirador i no s'han revisat a peu: són orientatius. Els temps són aproximats, caminant a un ritme tranquil i amb pauses per descansar. Alguns camins tenen escales o pendents i no són adaptats per a cadires de rodes ni cotxets. Camina amb atenció al trànsit i a l'estat dels camins.",
+          "El mirador és només el punt de referència del recorregut. Més informació a <a href=\"https://elarasocial.com/\" target=\"_blank\" rel=\"noopener\">elarasocial.com</a>."
+        ]
+      },
+      "groups": [
+        {
+          "id": "quan-el-mon-miradors-1aqdbr",
+          "title": "Dorres, Osseja i 6 municipis més",
+          "maps": [
+            {
+              "mid": "1aqDbRazj0_bBgqizXY1Ne9WQi7KB2TI",
+              "ll": "42.5250,2.4250",
+              "z": 9,
+              "title": "Dorres, Osseja i 6 municipis més · miradors",
+              "label": "Mapa de miradors · 10 rutes"
+            }
+          ],
+          "sections": [
+            {
+              "title": "Dorres",
+              "id": "dorres-miradors",
+              "routes": [
+                {
+                  "n": 6001,
+                  "name": "Mirador",
+                  "start": "Inici i final: Mirador",
+                  "info": "1,31 km · 16–20 min caminant · 25–40 min amb pauses · circular",
+                  "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=298151437",
+                  "note": "El mirador no té nom a l'IGN."
+                }
+              ]
+            },
+            {
+              "title": "Osseja",
+              "id": "osseja-miradors",
+              "routes": [
+                {
+                  "n": 6002,
+                  "name": "Mirador",
+                  "start": "Inici i final: Mirador",
+                  "info": "1,31 km · 16–20 min caminant · 25–40 min amb pauses · circular",
+                  "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=298151480",
+                  "note": "El mirador no té nom a l'IGN."
+                },
+                {
+                  "n": 6003,
+                  "name": "Mirador",
+                  "start": "Inici i final: Mirador",
+                  "info": "1,36 km · 17–21 min caminant · 25–40 min amb pauses · anada i tornada",
+                  "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=298151483",
+                  "note": "El mirador no té nom a l'IGN."
+                },
+                {
+                  "n": 6004,
+                  "name": "Mirador",
+                  "start": "Inici i final: Mirador",
+                  "info": "1,72 km · 21–26 min caminant · 30–45 min amb pauses · circular",
+                  "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=298151520",
+                  "note": "El mirador no té nom a l'IGN."
+                }
+              ]
+            },
+            {
+              "title": "Santa Llocaia",
+              "id": "santa-llocaia-miradors",
+              "routes": [
+                {
+                  "n": 6005,
+                  "name": "Mirador",
+                  "start": "Inici i final: Mirador",
+                  "info": "1,66 km · 20–25 min caminant · 30–45 min amb pauses · circular",
+                  "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=298151522",
+                  "note": "El mirador no té nom a l'IGN."
+                }
+              ]
+            },
+            {
+              "title": "Sallagosa",
+              "id": "sallagosa-miradors",
+              "routes": [
+                {
+                  "n": 6006,
+                  "name": "Mirador",
+                  "start": "Inici i final: Mirador",
+                  "info": "1,42 km · 18–22 min caminant · 30–40 min amb pauses · anada i tornada",
+                  "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=298151545",
+                  "note": "El mirador no té nom a l'IGN."
+                }
+              ]
+            },
+            {
+              "title": "Llo",
+              "id": "llo-miradors",
+              "routes": [
+                {
+                  "n": 6007,
+                  "name": "Mirador",
+                  "start": "Inici i final: Mirador",
+                  "info": "1,50 km · 19–23 min caminant · 30–45 min amb pauses · anada i tornada",
+                  "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=298151584",
+                  "note": "El mirador no té nom a l'IGN."
+                }
+              ]
+            },
+            {
+              "title": "Sant Pere dels Forcats",
+              "id": "sant-pere-dels-forcats-miradors",
+              "routes": [
+                {
+                  "n": 6008,
+                  "name": "Mirador",
+                  "start": "Inici i final: Mirador",
+                  "info": "1,12 km · 14–17 min caminant · 25–35 min amb pauses · anada i tornada",
+                  "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=298151588",
+                  "note": "El mirador no té nom a l'IGN. El mirador és a uns 296 m del camí més proper a OSM."
+                }
+              ]
+            },
+            {
+              "title": "Castell de Vernet",
+              "id": "castell-de-vernet-miradors",
+              "routes": [
+                {
+                  "n": 6009,
+                  "name": "Mirador",
+                  "start": "Inici i final: Mirador",
+                  "info": "1,42 km · 17–22 min caminant · 25–40 min amb pauses · anada i tornada",
+                  "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=298151599",
+                  "note": "El mirador no té nom a l'IGN. El mirador és a uns 34 m del camí més proper a OSM."
+                }
+              ]
+            },
+            {
+              "title": "Prats de Molló i la Presta",
+              "id": "prats-de-mollo-i-la-presta-miradors",
+              "routes": [
+                {
+                  "n": 6010,
+                  "name": "Mirador",
+                  "start": "Inici i final: Mirador",
+                  "info": "1,42 km · 17–22 min caminant · 25–40 min amb pauses · anada i tornada",
+                  "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=298151601",
+                  "note": "El mirador no té nom a l'IGN."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "quan-el-mon-miradors-1fidvo",
+          "title": "Prats de Molló i la Presta, la Menera i 4 municipis més",
+          "maps": [
+            {
+              "mid": "1fIDVo2PNU7kdqYsa-uJ5xc9H1ihoJH8",
+              "ll": "42.4500,2.8000",
+              "z": 11,
+              "title": "Prats de Molló i la Presta, la Menera i 4 municipis més · miradors",
+              "label": "Mapa de miradors · 9 rutes"
+            }
+          ],
+          "sections": [
+            {
+              "title": "Prats de Molló i la Presta",
+              "id": "prats-de-mollo-i-la-presta-miradors-1fidvo",
+              "routes": [
+                {
+                  "n": 6011,
+                  "name": "Mirador",
+                  "start": "Inici i final: Mirador",
+                  "info": "1,39 km · 17–21 min caminant · 25–40 min amb pauses · anada i tornada",
+                  "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=298151603",
+                  "note": "El mirador no té nom a l'IGN."
+                },
+                {
+                  "n": 6012,
+                  "name": "Mirador",
+                  "start": "Inici i final: Mirador",
+                  "info": "1,34 km · 17–21 min caminant · 25–40 min amb pauses · anada i tornada",
+                  "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=298151605",
+                  "note": "El mirador no té nom a l'IGN. El mirador és a uns 32 m del camí més proper a OSM."
+                }
+              ],
+              "route_prefix": "prats-de-mollo-i-la-presta-miradors",
+              "nav": "Prats de Molló i la Presta (miradors, mapa 1fIDVo)"
+            },
+            {
+              "title": "la Menera",
+              "id": "la-menera-miradors",
+              "routes": [
+                {
+                  "n": 6014,
+                  "name": "Mirador",
+                  "start": "Inici i final: Mirador",
+                  "info": "1,34 km · 17–21 min caminant · 25–40 min amb pauses · anada i tornada",
+                  "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=298151653",
+                  "note": "El mirador no té nom a l'IGN."
+                }
+              ]
+            },
+            {
+              "title": "Serrallonga",
+              "id": "serrallonga-miradors",
+              "routes": [
+                {
+                  "n": 6015,
+                  "name": "Mirador",
+                  "start": "Inici i final: Mirador",
+                  "info": "1,41 km · 17–22 min caminant · 25–40 min amb pauses · circular",
+                  "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=298151655",
+                  "note": "El mirador no té nom a l'IGN."
+                },
+                {
+                  "n": 6016,
+                  "name": "Mirador",
+                  "start": "Inici i final: Mirador",
+                  "info": "1,44 km · 18–22 min caminant · 30–40 min amb pauses · anada i tornada",
+                  "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=298151658",
+                  "note": "El mirador no té nom a l'IGN. El mirador és a uns 85 m del camí més proper a OSM."
+                }
+              ]
+            },
+            {
+              "title": "Sant Llorenç de Cerdans",
+              "id": "sant-llorenc-de-cerdans-miradors",
+              "routes": [
+                {
+                  "n": 6017,
+                  "name": "Mirador",
+                  "start": "Inici i final: Mirador",
+                  "info": "1,33 km · 16–20 min caminant · 25–40 min amb pauses · anada i tornada",
+                  "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=298151663",
+                  "note": "El mirador no té nom a l'IGN. El mirador és a uns 160 m del camí més proper a OSM."
+                }
+              ]
+            },
+            {
+              "title": "Montboló",
+              "id": "montbolo-miradors",
+              "routes": [
+                {
+                  "n": 6018,
+                  "name": "Mirador",
+                  "start": "Inici i final: Mirador",
+                  "info": "1,25 km · 15–19 min caminant · 25–40 min amb pauses · circular",
+                  "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=298151666",
+                  "note": "El mirador no té nom a l'IGN."
+                }
+              ]
+            },
+            {
+              "title": "els Banys d'Arles i Palaldà",
+              "id": "els-banys-d-arles-i-palalda-miradors",
+              "routes": [
+                {
+                  "n": 6019,
+                  "name": "Mirador",
+                  "start": "Inici i final: Mirador",
+                  "info": "1,02 km · 13–16 min caminant · 25–35 min amb pauses · circular",
+                  "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=298151668",
+                  "note": "El mirador no té nom a l'IGN."
+                },
+                {
+                  "n": 6020,
+                  "name": "Mirador",
+                  "start": "Inici i final: Mirador",
+                  "info": "1,63 km · 20–25 min caminant · 30–45 min amb pauses · circular",
+                  "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=298151712",
+                  "note": "El mirador no té nom a l'IGN."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "quan-el-mon-miradors-1v36hg",
+          "title": "Ceret, Morellàs i les Illes i 4 municipis més",
+          "maps": [
+            {
+              "mid": "1V36HGsVxldMXAmY1Rq32RoCURI5ADbY",
+              "ll": "42.4750,2.9250",
+              "z": 10,
+              "title": "Ceret, Morellàs i les Illes i 4 municipis més · miradors",
+              "label": "Mapa de miradors · 8 rutes"
+            }
+          ],
+          "sections": [
+            {
+              "title": "Ceret",
+              "id": "ceret-miradors",
+              "routes": [
+                {
+                  "n": 6021,
+                  "name": "Mirador",
+                  "start": "Inici i final: Mirador",
+                  "info": "1,34 km · 17–21 min caminant · 25–40 min amb pauses · circular",
+                  "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=298151714",
+                  "note": "El mirador no té nom a l'IGN."
+                },
+                {
+                  "n": 6022,
+                  "name": "Mirador",
+                  "start": "Inici i final: Mirador",
+                  "info": "1,46 km · 18–22 min caminant · 30–40 min amb pauses · anada i tornada",
+                  "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=298151718",
+                  "note": "El mirador no té nom a l'IGN."
+                }
+              ]
+            },
+            {
+              "title": "Morellàs i les Illes",
+              "id": "morellas-i-les-illes-miradors",
+              "routes": [
+                {
+                  "n": 6023,
+                  "name": "Mirador",
+                  "start": "Inici i final: Mirador",
+                  "info": "1,40 km · 17–22 min caminant · 25–40 min amb pauses · anada i tornada",
+                  "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=298151720",
+                  "note": "El mirador no té nom a l'IGN."
+                }
+              ]
+            },
+            {
+              "title": "la Roca d'Albera",
+              "id": "la-roca-d-albera-miradors",
+              "routes": [
+                {
+                  "n": 6024,
+                  "name": "Mirador",
+                  "start": "Inici i final: Mirador",
+                  "info": "1,40 km · 17–22 min caminant · 25–40 min amb pauses · anada i tornada",
+                  "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=298151759",
+                  "note": "El mirador no té nom a l'IGN."
+                }
+              ]
+            },
+            {
+              "title": "Argelers",
+              "id": "argelers-miradors",
+              "routes": [
+                {
+                  "n": 6025,
+                  "name": "Mirador",
+                  "start": "Inici i final: Mirador",
+                  "info": "1,74 km · 21–27 min caminant · 30–45 min amb pauses · circular",
+                  "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=298151763",
+                  "note": "El mirador no té nom a l'IGN."
+                }
+              ]
+            },
+            {
+              "title": "Portvendres",
+              "id": "portvendres-miradors",
+              "routes": [
+                {
+                  "n": 6026,
+                  "name": "Mirador",
+                  "start": "Inici i final: Mirador",
+                  "info": "1,38 km · 17–21 min caminant · 25–40 min amb pauses · anada i tornada",
+                  "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=298151768",
+                  "note": "El mirador no té nom a l'IGN."
+                }
+              ]
+            },
+            {
+              "title": "Banyuls de la Marenda",
+              "id": "banyuls-de-la-marenda-miradors",
+              "routes": [
+                {
+                  "n": 6027,
+                  "name": "Mirador",
+                  "start": "Inici i final: Mirador",
+                  "info": "1,40 km · 17–22 min caminant · 25–40 min amb pauses · anada i tornada",
+                  "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=298151771",
+                  "note": "El mirador no té nom a l'IGN."
+                },
+                {
+                  "n": 6028,
+                  "name": "Mirador",
+                  "start": "Inici i final: Mirador",
+                  "info": "1,38 km · 17–21 min caminant · 25–40 min amb pauses · anada i tornada",
+                  "wikiloc": "https://www.wikiloc.com/wikiloc/view.do?id=298151773",
+                  "note": "El mirador no té nom a l'IGN."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

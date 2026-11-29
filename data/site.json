@@ -73,7 +73,8 @@
     {"slug": "terres-de-l-ebre", "name": "Terres de l'Ebre", "region": "Baix Ebre, Montsià i Terra Alta", "icon": "plant"},
     {"slug": "terres-gironines", "name": "Terres Gironines", "region": "Alt Empordà, Gironès i Selva (sense Olot)", "icon": "tree"},
     {"slug": "valles-occidental", "name": "Vallès Occidental", "region": "Barberà del Vallès, Sabadell, Sant Cugat del Vallès i Terrassa", "icon": "map"},
-    {"slug": "valles-oriental", "name": "Vallès Oriental", "region": "Caldes de Montbui, Granollers, Sant Celoni, Santa Eulàlia de Ronçana i Santa Maria de Palautordera", "icon": "footprints"}
+    {"slug": "valles-oriental", "name": "Vallès Oriental", "region": "Caldes de Montbui, Granollers, Sant Celoni, Santa Eulàlia de Ronçana i Santa Maria de Palautordera", "icon": "footprints"},
+    {"slug": "catalunya-nord", "name": "Catalunya Nord", "region": "Cerdanya, Conflent, Vallespir, Albera i Costa Vermella", "icon": "globe"}
   ],
 
   "subpages": [
