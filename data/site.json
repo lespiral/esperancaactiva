@@ -410,6 +410,9 @@
     "none_link": {"text": "Ets fora de Catalunya?", "label": "esperanzaactiva.org", "url": "https://esperanzaactiva.org/", "lang": "es"},
     "foot": "Ara hi ha rutes a {n} pobles i ciutats.",
     "foot_course": "Ara hi ha rutes d'aquest curs a {n} pobles i ciutats.",
+    "centros_name": "Rutes des de centres educatius",
+    "routes_centros": ["1 ruta des de centres educatius", "{n} rutes des de centres educatius"],
+    "foot_centros": "I {n} rutes més que surten de centres educatius públics.",
     "routes": ["1 ruta", "{n} rutes"],
     "towns": ["1 poble o ciutat", "{n} pobles i ciutats"],
     "units": [["1 província", "{n} províncies"], ["1 comarca", "{n} comarques"]]
