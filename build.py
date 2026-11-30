@@ -543,6 +543,9 @@ _dup = {c["slug"] for c in CENTRES if [x["slug"] for x in CENTRES].count(c["slug
 assert not _dup, f"centres repetits: {_dup}"
 CENTRES.sort(key=lambda c: sort_key(c["nom"]))
 
+sys.path.insert(0, str(ROOT / "tools"))
+import centros_fuera
+CF_STATS = centros_fuera.build(render, ROOT, DATA, OUT, site_t, "ca")
 render("home.html", "", section="inici")
 render("courses.html", "cursos", section="cursos", page_title="Els cursos", cp=site_t["courses_page"])
 render("cities.html", "ciutats", section="ciutats", page_title=site_t["cities_page"]["title"], cp=site_t["cities_page"])
