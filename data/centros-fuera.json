@@ -1,0 +1,67 @@
+{
+ "base": "rutes-centres-educatius",
+ "section": "educatius",
+ "wikiloc_url": "https://ca.wikiloc.com/wikiloc/view.do?id={id}",
+ "com": {
+  "Comunitat Valenciana": [
+   "comunitat-valenciana",
+   "Comunitat Valenciana"
+  ],
+  "Illes Balears": [
+   "illes-balears",
+   "Illes Balears"
+  ]
+ },
+ "prov": {
+  "Alicante": "Alacant",
+  "Castellón": "Castelló",
+  "Valencia": "València"
+ },
+ "types": {
+  "CEIP": "Escola pública d'educació infantil i primària.",
+  "IES": "Institut públic d'educació secundària.",
+  "CRA": "Escola rural agrupada pública.",
+  "CEE": "Centre públic d'educació especial.",
+  "CEIPSO": "Escola pública d'educació infantil, primària i secundària obligatòria.",
+  "IESO": "Institut públic d'educació secundària obligatòria."
+ },
+ "t": {
+  "kicker": "Centres educatius",
+  "page_title": "Rutes des de centres educatius",
+  "index_name": "Rutes des de centres educatius",
+  "lead": "{n} rutes a peu que surten de centres educatius públics de {name}. Tria el teu municipi o cerca el teu centre.",
+  "lead_split": "{n} rutes a peu que surten de centres educatius públics de {name}. Tria la teva província.",
+  "provinces_title": "Tria la teva província",
+  "see": "Veure els centres",
+  "center": "centre",
+  "centers": "centres",
+  "towns": "municipis",
+  "provinces": "províncies",
+  "min": "min",
+  "walking": "caminant",
+  "pauses": "amb pauses",
+  "wikiloc": "Mira-la a Wikiloc",
+  "wikiloc_aria": "Obre la ruta a Wikiloc (pestanya nova)",
+  "map_btn": "Obre el mapa",
+  "lang_note": "Als municipis amb llengua pròpia, la fitxa de cada ruta al mapa i a Wikiloc va primer en aquesta llengua i després en castellà.",
+  "filter_label": "Cerca el teu municipi o el teu centre",
+  "filter_placeholder": "Escriu el nom del teu municipi o del teu centre",
+  "filter_count": "{n} centres trobats",
+  "filter_empty": "No hi ha cap centre amb aquest nom. Prova amb una altra part del nom.",
+  "index_title": "Rutes des de centres educatius públics",
+  "index_lead": "{n} rutes a peu que surten de la porta de centres educatius públics del País Valencià i de les Illes Balears. Cerca el teu centre o tria el teu territori.",
+  "com_title": "Tria el teu territori",
+  "cat_note": "Les rutes dels centres de Catalunya són a les pàgines de cada <a href=\"{root}ciutats/\">ciutat i comarca</a>.",
+  "link_title": "Rutes des de centres educatius públics",
+  "link_text": "Més de {n} rutes a peu que surten de la porta d'un centre educatiu públic del País Valencià i de les Illes Balears. Cerca el teu.",
+  "link_btn": "Cerca el meu centre"
+ },
+ "nearby": {
+  "title": "Troba els centres més propers a tu",
+  "intro": "Fes servir la teva ubicació o escriu una adreça i et mostrem les rutes que comencen als centres més propers.",
+  "js": {
+   "results": "Centres més propers a {where}",
+   "far": "Encara no hi ha cap centre amb ruta a prop teu en aquesta pàgina: el més proper és a {d}."
+  }
+ }
+}
