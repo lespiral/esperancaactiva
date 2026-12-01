@@ -105,6 +105,29 @@ ZONES_TEXT = {
 }
 
 
+# Paquet A (1/12/2026): una sola entrada per poble als desplegables (la primera secció del poble).
+# Un poble que continua en un altre mapa té una secció nova (manresa-centres-educatius-2) amb el
+# mateix route_prefix: no surt al desplegable, però la secció i el seu id es mantenen.
+def _town_key(s):
+    return s.get("route_prefix") or s["id"]
+
+
+def _first_of_town(s, seen):
+    k = _town_key(s)
+    if k in seen:
+        return False
+    seen.add(k)
+    return True
+
+
+def _zone_label(s):
+    """Nom del poble al desplegable: el «nav» si diu una altra cosa que el mapa (p. ex. «Torelló · Osonament»); si no, el títol."""
+    nav = s.get("nav")
+    if nav and not re.search(r"\bmapa\b", nav):
+        return nav
+    return s["title"]
+
+
 def add_zones(b, groups, course, cfg, pid=None):
     """Si un bloc (o una part d'un bloc) té molts mapes, hi posa un desplegable per
     saltar al districte, la zona o el mapa. Diversos grups (p. ex. un per districte):
@@ -113,12 +136,13 @@ def add_zones(b, groups, course, cfg, pid=None):
     bloc, una opció per districte (camp "district" de cada grup). Els textos es poden
     canviar amb "zones" a la ciutat o al bloc: {"label": ..., "placeholder": ..., "back": ...}."""
     options, targets = [], []
+    seen_towns = set()
     if cfg.get("by") == "section":
         # Una opció per secció (p. ex. un municipi d'un territori), que porta a la secció.
         # Funciona amb un sol grup o amb diversos (un per mapa).
         kind = "zona"
         for g in groups:
-            options += [(s.get("nav") or s["title"], s["id"]) for s in g.get("sections") or []]
+            options += [(_zone_label(s), s["id"]) for s in g.get("sections") or [] if _first_of_town(s, seen_towns)]
             if g["maps"]:
                 targets.append((g["maps"][0], g["title"]))
     elif len(groups) > 1 and cfg.get("by") == "district":
@@ -135,7 +159,7 @@ def add_zones(b, groups, course, cfg, pid=None):
         kind = "zona"
         for g in groups:
             if g.get("sections"):
-                options += [(s["title"], g["id"]) for s in g["sections"]]
+                options += [(_zone_label(s), g["id"]) for s in g["sections"] if _first_of_town(s, seen_towns)]
             else:
                 options.append((g["title"], g["id"]))
             if g["maps"]:
@@ -177,6 +201,54 @@ for s in fp["sections"]:
     # Cada pregunta: [pregunta, resposta] o [pregunta, resposta, infografia] (p. ex. "i-despres": la infografia surt dins la resposta)
     s["items"] = [(it[0], bw_html if it[1] == "__before_walk__" else Markup(f"<p>{it[1]}</p>"), slugify(it[0]), it[2] if len(it) > 2 else None) for it in s["items"]]
 site["home"]["faq"] = [(q, Markup(f"<p>{a}</p>")) for q, a in site["home"]["faq"]]
+
+# Paquet A (1/12/2026): només presentació, cap id ni ruta es mou.
+PRES_T = {"rutes": "rutes", "ruta": "ruta", "here": "en aquesta pàgina", "munis": "municipis"}
+
+
+def presentacio(city, blocks, is_territory):
+    """Capçalera dels blocs de 10 rutes d'un sol poble que en té més d'un («Manresa · rutes 5–14»),
+    resum per poble (si el poble és en més d'un mapa o curs) i resum de la pàgina, tot de les dades."""
+    T = PRES_T
+    town = {}   # títol del poble → {bloc: [n rutes, id de la primera secció]}
+    for b in blocks:
+        per_key = {}
+        for g in b["groups"]:
+            for s in g.get("sections") or []:
+                per_key.setdefault(_town_key(s), set()).add(g["id"])
+                t = town.setdefault(s["title"], {})
+                v = t.setdefault(b["course"]["anchor"], [0, s["id"], b["course"]["short"]])
+                v[0] += len(s["routes"])
+        for g in b["groups"]:
+            secs = g.get("sections") or []
+            if len(secs) == 1 and len(per_key[_town_key(secs[0])]) > 1:
+                ns = [r["n"] for r in secs[0]["routes"]]
+                g["head"] = f"{secs[0]['title']} · {T['rutes']} {min(ns)}–{max(ns)}"
+                for m in g["maps"]:
+                    if m.get("label") == g["title"]:
+                        m["label"] = g["head"]
+        b["_per_key"] = per_key
+    for b in blocks:
+        done = set()
+        for g in b["groups"]:
+            for s in g.get("sections") or []:
+                if s["title"] in done:
+                    continue
+                done.add(s["title"])
+                t = town[s["title"]]
+                if len(t) < 2 and len(b["_per_key"][_town_key(s)]) < 2:
+                    continue
+                tot = sum(v[0] for v in t.values())
+                s["town_sum"] = {"head": f"{s['title']}: {tot} {T['ruta'] if tot == 1 else T['rutes']} {T['here']}",
+                                 "parts": [{"text": f"{v[2]} {v[0]}", "href": None if a == b["course"]["anchor"] else v[1]} for a, v in t.items()] if len(t) > 1 else []}
+        del b["_per_key"]
+    tot = sum(b["total"] for b in blocks)
+    if tot:
+        line = f"{city['name']}: {tot} {T['ruta'] if tot == 1 else T['rutes']}"
+        if is_territory and len(town) > 1:
+            line += f" en {len(town)} {T['munis']}"
+        city["page_sum"] = line
+
 
 def process_groups(groups, course):
     """Posa els ids als grups, als districtes o barris i a les rutes, i l'enllaç al
@@ -270,6 +342,7 @@ for c in site["cities"] + site.get("territories", []) + site.get("subpages", [])
     city["tele"] = True
     # Primer els cursos que tenen rutes en aquesta ciutat; després, els que encara no en tenen
     city["blocks"] = [b for b in blocks if b["total"]] + [b for b in blocks if not b["total"]]
+    presentacio(city, blocks, is_territory)
     if is_subpage:   # pàgina penjada d'una ciutat: no surt a les llistes de ciutats, menús ni resums
         subpages.append(city)
         continue
