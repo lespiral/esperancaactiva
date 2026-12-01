@@ -393,7 +393,12 @@
       "away": "a {d}",
       "go": "Mira la ruta",
       "map": "Obre el mapa",
-      "course_go": "Ves al curs"
+      "course_go": "Ves al curs",
+      "warn_before": "Per ara, aquest curs no té rutes a prop teu. Mira què hi ha a la teva ciutat o província:",
+      "warn_after": "O camina a prop de casa o per un lloc tranquil.",
+      "warn_link": "Veure les rutes {de_where}",
+      "warn_generic": "Veure les ciutats amb rutes",
+      "cities_path": "ciutats/"
     }
   },
 
