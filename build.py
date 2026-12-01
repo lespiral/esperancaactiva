@@ -715,6 +715,12 @@ _promoters = [next(e for e in _ap["espais"] if e["id"] == i) for i in site["cent
 render("centres.html", "centres-colaboradors", section="entitats", page_title=site["centres_page"]["title"], page_description="Centres que col·laboren amb Camins d'Esperança [Activa]. Encara no n'hi ha cap: estem començant.", cp=site_t["centres_page"], ap=_ap, promoters=_promoters, centres=CENTRES)
 for _c in CENTRES:
     render("centre.html", f"centres/{_c['slug']}", section="entitats", page_title=f"{_c['nom']} · {site['centre_page']['badge']}", page_description=_c["benvinguda"], centre=_c, ce=site_t["centre_page"], centre_prova=bool(_c.get("prova")))
+# Pàgina d'arribada per a qui ve d'una entitat (data/site.json › landing). Surt al sitemap, no al menú.
+_lp = site["landing"]
+for _k in _lp["thinkific"]:
+    if not courses[_k].get("thinkific"):
+        sys.exit(f"landing: el curs {_k} no té enllaç de Thinkific a data/site.json")
+render("landing.html", _lp["slug"], section=_lp["section"], page_title=_lp["title"], page_description=_lp["lead"], lp=_lp)
 for c in site["courses"]:
     render("course.html", c["slug"], section="cursos", page_title=c["title"], page_description=c["subtitle"], course=c)
     # Adreces velles del curs (data/site.json › courses › old_slugs): pàgina de redirecció a l'adreça nova (meta refresh,
