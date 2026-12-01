@@ -128,3 +128,13 @@ Tot és a `data/site.json` i les plantilles; el mateix codi a la .cat i a la .or
 - **Un centre:** `data/centres/<slug>.json` → `/centres/<slug>/` (plantilla `centre.html`, textos a `centre_page`). Camps: `nom`, `ciutat`, `benvinguda`, `consentiment: true` (obligatori: sense això `build.py` s'atura), `logo` (opcional, a `src/img/centres/`) i `rutes_url` (opcional). Cap centre ni entitat externa hi surt sense acord escrit de l'Aleix.
 - **Renders de prova:** `BUILD_OUT=/tmp/prova CENTRES_PROVA=1 REDIRECTS=1 python3 build.py` genera a una altra carpeta (sense tocar `docs/`) amb el centre fictici de `tools/prova/centres/` i les redireccions actives. Mai s'ha de publicar.
 - **Redireccions (fase 2, 23 de novembre de 2026, branca `entitats-camins`):** `data/site.json` › `redirects` (`active: true`). Només s'han de publicar el mateix dia que la pàgina nova d'Elara Social (`/entitats/camins/`). Les 4 pàgines antigues passen a ser pàgines de redirecció (meta refresh, canonical a la pàgina nova, enllaç visible, fora del sitemap): `/entitats-i-espais-afins/` → `…/entitats/camins/#entitats`; `/entitats-del-prat/` → `…/entitats/camins/`; `/centres-de-salut/` → `#salut`; `/centres-educatius/` → `#escoles`. El botó «Voleu que el vostre centre sigui el primer?» (`centres_page.first_url`) porta a `…/entitats/camins/#centre-colaborador`. El contingut a rescatar és al document del projecte «rescat-entitats-22-nov».
+
+## Comprovador d'abans i després (1/12/2026)
+
+`tools/comprovador.py` compara el `docs/` publicat (el d'abans) amb el `docs/` nou i falla si desapareix qualsevol cosa que no estigui prevista: pàgines, ids (rutes, seccions, grups, mapes), rutes del cercador per ubicació, enllaços de fora i fitxers, i si apareix cap enllaç intern trencat nou. Sense que passi, no es puja res a `main`.
+
+1. Abans de tocar res: `git worktree add /tmp/base main` (o copiar `docs/` a una carpeta fora del repositori) i `python3 build.py > /tmp/base.log` per tenir el log de «abans».
+2. Fer els canvis, `python3 build.py > /tmp/nou.log`.
+3. `python3 tools/comprovador.py --base /tmp/base/docs --new docs --base-log /tmp/base.log --new-log /tmp/nou.log`
+
+El que s'ha decidit retirar (una pàgina, uns ids) es posa en un JSON de «permesos» (`--permesos`; el format és a la capçalera de l'script). Sense aquest fitxer, qualsevol baixa és un error.

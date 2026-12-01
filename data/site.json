@@ -281,15 +281,17 @@
   "home": {
     "kicker": "Una pràctica, una caminada, un petit pas.",
     "title": "Camins d'Esperança [Activa] · Cursos gratuïts i rutes a peu per cuidar-te",
-    "lead": "Cursos digitals gratuïts de 7 passes per convertir el que et preocupa en un primer pas possible, amb rutes a peu a prop de casa.",
+    "lead": "Escolta una pràctica guiada, camina una ruta a prop de casa i fes un primer pas possible. Gratis, en 7 passes.",
     "q1": "Què et porta aquí?",
     "q2": "On vols caminar?",
     "q2_text": "Cada ciutat, poble o comarca té el seu **mapa i les seves rutes**. **A prop de casa**. N'hi ha de molt curtes, d'uns 10 minuts, i de més llargues, de més d'una hora.",
     "q2_cities": "Se n'aniran afegint més, curs a curs.",
     "each_course": "Cada curs té les seves rutes a cada lloc: el curs et dona la pràctica, i la ruta, el temps per caminar-la. No hi trobes el teu poble o la teva ciutat? Fes la caminada a prop de casa o en un lloc tranquil.",
+    "reach": {"title": "On hi ha rutes de cada curs", "and": "i", "more": "més"},
+    "neighbourhood": "Cada ruta comença en un lloc del teu barri: un parc, un centre de salut, una entitat o una cooperativa que treballa el que et preocupa.",
     "how_title": "Com funciona",
     "how": [
-      ["headphones", "1. Fes la pràctica", "Escolta l'àudio o mira el vídeo de la passa abans de sortir."],
+      ["headphones", "1. Fes la pràctica", "Escolta l'àudio de la passa abans de sortir."],
       ["map", "2. Tria una ruta", "Mira el mapa de la teva ciutat, poble o comarca i escull la que s'adapti al teu temps."],
       ["sneaker", "3. Camina i observa", "Deixa que la pràctica t'acompanyi, al teu ritme i sense buscar respostes ràpides."],
       ["sun", "4. Porta-ho al dia a dia", "Pensa què t'emportes: una mirada nova, una necessitat o un petit pas possible."]
@@ -300,7 +302,7 @@
     "seven_moments": [
       ["Practica:", "una pràctica guiada d'uns 15 minuts."],
       ["Camina:", "un temps de reflexió en una de les rutes."],
-      ["Integra:", "un vídeo de tancament per portar-ho a la vida."]
+      ["Integra:", "un moment de tancament per portar-ho a la vida."]
     ],
     "faq": [
       ["És realment gratuït?", "Sí. Només t'has de donar d'alta a la plataforma dels cursos. Guardarem les teves dades per enviar-te futures comunicacions, i sempre te'n podràs donar de baixa."],
@@ -329,6 +331,7 @@
       "kicker": "Per a entitats",
       "title": "El vostre espai pot ser un punt de partida",
       "text": "Si sou un centre de salut, una escola, un servei municipal, una cooperativa o un col·lectiu, podeu orientar cap a aquests cursos i rutes. Estem començant i busquem els primers centres col·laboradors.",
+      "pending": "La primera conversa és sense compromís: us expliquem com ho faríem al vostre espai.",
       "buttons": [["Veure què us proposem", "https://elarasocial.com/entitats/camins/", true], ["Veure els centres col·laboradors", "centres-colaboradors/"]],
       "external_note": "s'obre a Elara Social"
     },
@@ -428,7 +431,7 @@
     "how_intro": "El teu centre no ha d'organitzar res: només **orientar**. La resta ho fa cada persona al seu ritme.",
     "what_title": "Què és Camins d'Esperança [Activa]",
     "what": [
-      "Són **cursos en línia gratuïts, de 7 passes**, per afrontar el que ens preocupa amb més presència, suport i un petit pas possible. Cada pas combina una breu explicació amb una pràctica guiada d'àudio o vídeo, i una caminada de reflexió.",
+      "Són **cursos en línia gratuïts, de 7 passes**, per afrontar el que ens preocupa amb més presència, suport i un petit pas possible. Cada pas combina una breu explicació amb una pràctica guiada en àudio, i una caminada de reflexió.",
       "Cada curs va acompanyat de **rutes a peu, curtes i circulars**, que surten d'equipaments del barri, com els centres de salut. La persona les fa sola i al seu ritme."
     ],
     "why_title": "Per què encaixa amb el que fa el teu centre",
@@ -485,7 +488,7 @@
     "nus_intro": "Moltes persones de la comunitat educativa porten dolor, preocupació o cansament. Al centre poden trobar un **recurs** i, amb ell, aquest malestar pot transformar-se en **claredat, suport i una acció possible**, sostinguts per la comunitat.",
     "what_title": "Què és Camins d'Esperança [Activa]",
     "what": [
-      "Són **cursos en línia gratuïts, de 7 passes**, per afrontar el que ens preocupa amb més presència, suport i un petit pas possible. Cada passa combina una breu explicació amb una pràctica guiada d'àudio o vídeo, i una caminada de reflexió.",
+      "Són **cursos en línia gratuïts, de 7 passes**, per afrontar el que ens preocupa amb més presència, suport i un petit pas possible. Cada passa combina una breu explicació amb una pràctica guiada en àudio, i una caminada de reflexió.",
       "Cada curs va acompanyat de **rutes a peu, curtes i circulars**. Les d'aquesta pàgina surten de la porta de centres educatius. La persona les fa sola i al seu ritme."
     ],
     "why_title": "Per què pot encaixar al teu centre",
@@ -546,7 +549,7 @@
           ["És teràpia?", "No. És un curs vivencial de pràctiques i reflexió. Pot ajudar molt, però no substitueix la psicoteràpia si estàs en un moment clínicament delicat. Si estàs passant un moment molt difícil, parla amb el teu CAP o truca al <a href=\"tel:061\">061</a>. Si penses en fer-te mal, truca al <a href=\"tel:024\">024</a>. En una emergència, al <a href=\"tel:112\">112</a>."],
           ["I si em preocupa desbordar-me emocionalment?", "És una preocupació habitual. El curs està plantejat com un espai segur i respectuós on tu marques el ritme: pots parar, respirar o deixar-ho quan ho necessitis. Si estàs en un moment especialment sensible, ens ho pots comentar abans i ho valorem plegats."],
           ["És realment gratuït?", "Sí. Només t'has de donar d'alta a la plataforma dels cursos. Guardarem les teves dades per enviar-te futures comunicacions, i sempre te'n podràs donar de baixa."],
-          ["Quant dura un curs?", "Són 7 passes, i les pots fer en 7 dies o al teu ritme. Cada passa té tres moments: una pràctica guiada d'uns 15 minuts, un temps de reflexió caminant en una de les rutes i un vídeo de tancament."],
+          ["Quant dura un curs?", "Són 7 passes, i les pots fer en 7 dies o al teu ritme. Cada passa té tres moments: una pràctica guiada d'uns 15 minuts, un temps de reflexió caminant en una de les rutes i un moment de tancament."],
           ["Què vol dir «esperança activa»?", "És el que proposa aquest curs: transformar el dolor i la incertesa en claredat, suport i acció significativa, sostinguda per la comunitat."],
           ["Què passa quan acabo?", "El tancament et deixa uns passos petits i concrets i obre la porta a continuar el camí en comunitat o amb processos més amplis, si ho vols. I sempre pots tornar a començar, si cal revisar o aprofundir: és un camí en espiral.", "i-despres"]
         ]
@@ -583,7 +586,7 @@
     "nus_intro": "Moltes persones arriben a una entitat, a un casal o a un servei amb dolor, incertesa o cansament. Allà reben un **recurs** i, amb ell, aquest malestar pot transformar-se en **claredat, suport i una acció possible**, sostinguts per la comunitat.",
     "what_title": "Què és Camins d'Esperança [Activa]",
     "what": [
-      "Són **cursos en línia gratuïts, de 7 passes**, per afrontar el que ens preocupa amb més presència, suport i un petit pas possible. Cada pas combina una breu explicació amb una pràctica guiada d'àudio o vídeo i una caminada de reflexió.",
+      "Són **cursos en línia gratuïts, de 7 passes**, per afrontar el que ens preocupa amb més presència, suport i un petit pas possible. Cada pas combina una breu explicació amb una pràctica guiada en àudio i una caminada de reflexió.",
       "Cada curs va acompanyat de **rutes a peu, curtes i amb mapa**, que surten d'entitats, equipaments i espais del Prat. La persona les fa sola i al seu ritme, i així coneix llocs reals de la ciutat on hi ha gent que fa una tasca col·lectiva."
     ],
     "why_title": "Per què encaixa amb el que fa l'entitat",
@@ -682,7 +685,7 @@
     "res_end": "Serveix igual per a qui ve a una **sessió**, a una **classe**, a un **taller** o a un **servei**.",
     "what_title": "Què és Camins d'Esperança [Activa]",
     "what": [
-      "Són **cursos en línia gratuïts, de 7 passes**, per afrontar el que ens preocupa amb més presència, suport i un petit pas possible. Cada pas combina una breu explicació amb una pràctica guiada d'àudio o vídeo i una caminada de reflexió.",
+      "Són **cursos en línia gratuïts, de 7 passes**, per afrontar el que ens preocupa amb més presència, suport i un petit pas possible. Cada pas combina una breu explicació amb una pràctica guiada en àudio i una caminada de reflexió.",
       "Cada curs va acompanyat de **rutes a peu, curtes i amb mapa**, que surten d'entitats, equipaments i espais com aquest. La persona les fa sola i al seu ritme, i així coneix llocs reals on hi ha gent que fa una tasca col·lectiva."
     ],
     "courses_btn": "Veure els cursos",
