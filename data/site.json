@@ -95,13 +95,7 @@
     "nearby_title": "Troba una ruta a prop teu",
     "nearby_intro": "Escriu el teu poble o la teva adreça i mira quines rutes tens a prop.",
     "nearby_btn": "Troba la ruta",
-    "_nota": "Pàgina d'arribada per a qui ve d'una entitat (QR). Doc 46 del Gestor, aprovat per l'Aleix l'01/12/2026. No surt al menú. La frase del barri i el bloc de seguretat són els de la portada (home.neighbourhood, home.therapy). thinkific: claus dels cursos el botó dels quals porta a la inscripció (l'adreça és a courses › thinkific); els altres porten a la pàgina del curs. Des de l'01/12/2026, els 4 (decisió de l'Aleix).",
-    "thinkific": [
-      "vida",
-      "cuidar",
-      "mon",
-      "dia"
-    ]
+    "_nota": "Pàgina d'arribada per a qui ve d'una entitat (QR). Doc 46 del Gestor, aprovat per l'Aleix l'01/12/2026. No surt al menú. La frase del barri i el bloc de seguretat són els de la portada (home.neighbourhood, home.therapy). Botons dels cursos (doc 47): si el curs té disponible=true i enllaç d'inscripció a inscripcio de la llengua de la web, botó amb course_btn; si no, rètol no clicable amb course_common.soon_label."
   },
   "courses": [
     {
@@ -118,7 +112,8 @@
       "passes_lead": "Les 7 passes ofereixen un espai per aturar-te, reconnectar amb allò que necessites i et va bé, posar paraules a allò que et preocupa i trobar una direcció i un primer pas possible, sense exigir-te resoldre-ho tot d'un cop.",
       "icon": "cloud-rain",
       "soon": true,
-      "thinkific": "https://espiral-elara-social.thinkific.com/enroll/3864247",
+      "disponible": false,
+      "inscripcio": {"ca": "", "es": ""},
       "for_lead": "Hi ha moments en què costa trobar orientació.",
       "for_list": [
         "Estàs passant per una separació, un dol o una pèrdua important.",
@@ -151,7 +146,8 @@
       "passes_lead": "Les 7 passes ofereixen un espai per aturar-te, reconèixer espais de sosteniment mutu, posar paraules a allò que et preocupa i trobar quin paper pots tenir i un primer pas possible, sense haver de carregar-ho tot tu.",
       "icon": "users-three",
       "soon": true,
-      "thinkific": "https://espiral-elara-social.thinkific.com/enroll/3837624",
+      "disponible": false,
+      "inscripcio": {"ca": "", "es": ""},
       "for_lead": "El malestar no sempre s'ha de sostenir en solitari.",
       "for_list": [
         "Et preocupa l'augment del malestar emocional, l'ansietat o la soledat.",
@@ -184,7 +180,8 @@
       "passes_lead": "Les 7 passes ofereixen un espai per aturar-te, reconnectar amb allò que estimes del món viu, posar paraules a allò que et preocupa i trobar un paper i un primer pas possible, sense haver de salvar el món tu sol/a.",
       "icon": "globe",
       "soon": true,
-      "thinkific": "https://espiral-elara-social.thinkific.com/enroll/3836823",
+      "disponible": false,
+      "inscripcio": {"ca": "", "es": ""},
       "for_lead": "La preocupació ecològica també parla del teu vincle amb el món viu.",
       "for_list": [
         "Et preocupa el canvi climàtic, els incendis, les sequeres o el futur del planeta.",
@@ -218,7 +215,8 @@
       "passes_lead": "Les 7 passes ofereixen un espai per aturar-te, reconèixer com podem sostenir una vida més digna, justa i solidària, posar paraules a allò que et preocupa, mirar-ho sense haver de solucionar-ho de seguida i trobar un primer pas possible.",
       "icon": "house",
       "soon": true,
-      "thinkific": "https://espiral-elara-social.thinkific.com/enroll/3835907",
+      "disponible": false,
+      "inscripcio": {"ca": "", "es": ""},
       "for_lead": "Hi ha preocupacions que no són només personals.",
       "for_list": [
         "Et preocupen la precarietat, l'accés a l'habitatge o la pressió econòmica del dia a dia.",
