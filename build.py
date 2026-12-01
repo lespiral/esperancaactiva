@@ -717,6 +717,11 @@ for _c in CENTRES:
     render("centre.html", f"centres/{_c['slug']}", section="entitats", page_title=f"{_c['nom']} · {site['centre_page']['badge']}", page_description=_c["benvinguda"], centre=_c, ce=site_t["centre_page"], centre_prova=bool(_c.get("prova")))
 for c in site["courses"]:
     render("course.html", c["slug"], section="cursos", page_title=c["title"], page_description=c["subtitle"], course=c)
+    # Adreces velles del curs (data/site.json › courses › old_slugs): pàgina de redirecció a l'adreça nova (meta refresh,
+    # canonical a la nova i enllaç visible), com les de data/site.json › redirects. No surten al sitemap.
+    for _old in c.get("old_slugs", []):
+        _render("redirect.html", _old, section="cursos", page_title=_rd["title"], redirect_to=SITE_URL + c["slug"] + "/",
+                rd={"title": _rd["title"], "link": _rd["link"]}, root="../")
 for city in cities:
     render("city.html", city["slug"], section="ciutats", page_title=city["name"], page_description=city["summary"], city=city)
 for t in subpages:
