@@ -11,7 +11,7 @@
   },
   "description": "Cursos digitals gratuïts de 7 passes per convertir el que et preocupa en un primer pas possible, amb rutes a peu a prop de casa. Una pràctica, una caminada, un petit pas.",
   "contact": {
-    "email": "esperanza@elarasocial.com",
+    "email": "esperanza.activa@elarasocial.com",
     "instagram": "@esperancaactiva.cat",
     "instagram_url": "https://www.instagram.com/esperancaactiva.cat/",
     "phone": "672 86 32 02",
@@ -264,7 +264,7 @@
     "passes_list_title": "Les 7 passes, en una llista",
     "cta_building": false,
     "building_label": "Properament",
-    "building_html": "No pots esperar? Escriu-nos a <a href=\"mailto:esperanza@elarasocial.com\">esperanza@elarasocial.com</a>.",
+    "building_html": "No pots esperar? Escriu-nos a <a href=\"mailto:esperanza.activa@elarasocial.com\">esperanza.activa@elarasocial.com</a>.",
     "soon_label": "Properament",
     "origin_tail": "Tria la que tinguis més a prop i fes-hi el temps de reflexió de cada passa.",
     "origin_note": "Els espais, entitats o organitzacions de sortida no participen en les rutes ni les recomanen: només en són el punt de partida.",
@@ -618,7 +618,7 @@
       }
     ],
     "contact_title": "Tinc un altre dubte",
-    "contact_html": "Escriu-nos a <a href=\"mailto:esperanza@elarasocial.com\">esperanza@elarasocial.com</a> o envia'ns un missatge a Instagram, <a href=\"https://www.instagram.com/esperancaactiva.cat/\">@esperancaactiva.cat</a>."
+    "contact_html": "Escriu-nos a <a href=\"mailto:esperanza.activa@elarasocial.com\">esperanza.activa@elarasocial.com</a> o envia'ns un missatge a Instagram, <a href=\"https://www.instagram.com/esperancaactiva.cat/\">@esperancaactiva.cat</a>."
   },
   "prat_page": {
     "kicker": "Per a entitats i equipaments del Prat",
