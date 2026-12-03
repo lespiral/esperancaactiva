@@ -302,14 +302,18 @@
   },
 
   "visuals": {
-    "_nota": "Imatges de la portada. Ara són il·lustracions SVG. Per posar-hi una foto: copia-la a src/img/ i escriu aquí 'src' (nom del fitxer, webp o jpg, idealment menys de 200 KB) i 'alt' (text alternatiu). Sense 'src', surt la il·lustració. Claus: hero, vida, cuidar, mon, dia, mapa, entitats.",
+    "_nota": "Imatges de la portada. Cada clau té una il·lustració SVG com a reserva. Per posar-hi una foto: copia-la a src/img/ i escriu 'src' (webp o jpg, menys de 200 KB), 'alt', i si cal 'src_m' (versió de mòbil), 'w' i 'h', 'pos' (object-position) i 'caption' (peu, només al mosaic). Hero: 'foto': false torna a la il·lustració (la foto es manté a la configuració). Claus: hero, vida, cuidar, mon, dia, mapa, entitats, carrer, jardi, cami, mans.",
     "map_label": true,
-    "hero": {"src": "", "alt": ""},
+    "hero": {"src": "ambient/parc-hero.webp", "src_m": "ambient/parc-hero-m.webp", "w": 840, "h": 1046, "pos": "50% 55%", "foto": true, "alt": "Camí de grava per un parc de ciutat amb arbres i bancs"},
     "vida": {"src": "", "alt": ""},
     "cuidar": {"src": "", "alt": ""},
     "mon": {"src": "", "alt": ""},
     "dia": {"src": "", "alt": ""},
     "mapa": {"src": "", "alt": ""},
+    "carrer": {"src": "ambient/carrer.webp", "src_m": "ambient/carrer-480.webp", "w": 960, "h": 640, "alt": "Carrer empedrat amb plàtans", "caption": "Pels carrers"},
+    "jardi": {"src": "ambient/jardi.webp", "src_m": "ambient/jardi-480.webp", "w": 960, "h": 600, "alt": "Jardí amb una font de pedra i un banc", "caption": "Per parcs i jardins"},
+    "cami": {"src": "ambient/cami.webp", "src_m": "ambient/cami-480.webp", "w": 960, "h": 640, "alt": "Camí de terra vora un camp", "caption": "Cap als miradors i camins"},
+    "mans": {"src": "ambient/mans.webp", "src_m": "ambient/mans-m.webp", "w": 760, "h": 680, "pos": "50% 50%", "alt": "Dues mans sostenint una tassa"},
     "entitats": {"src": "", "alt": ""}
   },
   "home": {
