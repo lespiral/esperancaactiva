@@ -509,7 +509,7 @@ def course_reach(top=3):
         names = [n for _, n in named[:top]]
         rest = place_tree(c["key"])["n"] - len(names)
         if rest > 0:
-            where = ", ".join(names) + (" " + R["and"] + " " if names else "") + plural(site["place_nav"]["towns"], rest).replace(str(rest), f"{rest:,}".replace(",", ".")) + "\u00a0" + R["more"]
+            where = ", ".join(names) + (" " + R["and"] + " " if names else "") + plural(site["place_nav"]["towns"], rest).replace(str(rest), milers(rest)) + "\u00a0" + R["more"]
         elif names:
             where = ", ".join(names[:-1]) + (" " + R["and"] + " " if len(names) > 1 else "") + names[-1]
         else:
@@ -610,10 +610,16 @@ def _example_route():
     return ""
 EXAMPLE_ROUTE = _example_route()
 
+def milers(n):
+    """Regla de l'Aleix (3/12/2026): 4 xifres sense punt (1822); 5 o més amb punt (11.125)."""
+    n = int(n)
+    return f"{n:,}".replace(",", ".") if abs(n) >= 10000 else str(n)
+
 env = Environment(loader=FileSystemLoader(SRC / "templates"), autoescape=select_autoescape(["html"]), trim_blocks=True, lstrip_blocks=True)
 env.filters["hl"] = hl
+env.filters["milers"] = milers
 env.filters["elara"] = elara
-env.globals.update(icon=icon, school_privacy_url=json.loads((DATA / "legal.json").read_text(encoding="utf-8")).get("school_privacy_url", ""), site=site_t, noindex=NOINDEX, version=str(int(time.time())),
+env.globals.update(icon=icon, milers=milers, school_privacy_url=json.loads((DATA / "legal.json").read_text(encoding="utf-8")).get("school_privacy_url", ""), site=site_t, noindex=NOINDEX, version=str(int(time.time())),
                    logo=(SRC / "img" / "logo.png").exists(),
                    partners_logo=(SRC / "img" / "lespiral-elara.png").exists(), example_route=EXAMPLE_ROUTE,
                    facilitator_photo=(SRC / "img" / "aleix-boronat.jpg").exists(),

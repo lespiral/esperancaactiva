@@ -375,7 +375,7 @@
         g.g.hidden = !!q && !hits;
         if (g.d) g.d.open = q ? hits > 0 : g.open;
       });
-      status.textContent = q ? (total ? tpl.replace('{n}', total) : empty) : '';
+      status.textContent = q ? (total ? tpl.replace('{n}', total >= 10000 ? String(total).replace(/\B(?=(\d{3})+$)/g, '.') : total) : empty) : '';
     }
     input.addEventListener('input', run);
   });
@@ -449,7 +449,7 @@
       m.d.open = !!q && n > 0 && n <= 30;
     });
     secs.forEach(function (x) { x.s.hidden = !!q && !x.tw.some(function (m) { return !m.d.hidden; }); });
-    status.textContent = q ? (total ? tpl.replace('{n}', total) : empty) : '';
+    status.textContent = q ? (total ? tpl.replace('{n}', total >= 10000 ? String(total).replace(/\B(?=(\d{3})+$)/g, '.') : total) : empty) : '';
   }
   input.addEventListener('input', run);
 })();
