@@ -315,40 +315,41 @@ def presentacio(city, blocks, is_territory):
                 v = t.setdefault(b["course"]["anchor"], [0, s["id"], b["course"]["short"]])
                 v[0] += len(s["routes"])
         b["_per_key"] = per_key
-    # Canvis 4 i 6 (3/12/2026): un desplegable per poble (territoris); si un poble surt en més d'un tipus de ruta,
-    # el títol en porta el tipus; si en té més d'un mapa: «Girona · centres educatius · mapa 2 de 4».
-    TAGS = {'dia': 'economia social', 'cuidar': 'centres educatius', 'mon': 'miradors', 'vida': 'vida'}
-    kinds = {}
+    # Canvis 4, 6 i 8 (3/12/2026): un desplegable per poble (territoris), sense el tipus de lloc de sortida (pot canviar);
+    # si el poble té més d'un mapa, a tota la pàgina: «Girona · mapa 2 de 4», numerats junts tots els mapes del poble.
+    joint = {}
+    if is_territory:
+        for b in blocks:
+            for g in b["groups"]:
+                for s in g.get("sections") or []:
+                    joint.setdefault(s["title"], set()).add((b["course"]["key"], g["id"]))
+    idx = {}
     for b in blocks:
-        for g in b["groups"]:
-            for s in g.get("sections") or []:
-                kinds.setdefault(s["title"], set()).add(b["course"]["key"])
-    for b in blocks:
-        per_key, idx = b["_per_key"], {}
+        per_key = b["_per_key"]
+        if not is_territory:
+            idx = {}
         for g in b["groups"]:
             secs = g.get("sections") or []
             if is_territory:
                 g["split"] = len(secs) > 1
             for s in secs:
-                key = _town_key(s)
-                tag = TAGS.get(b["course"]["key"]) if is_territory and len(kinds[s["title"]]) > 1 else None
-                s["tag"] = tag
-                base = f"{s['title']} · {tag}" if tag else s["title"]
-                n = len(per_key[key])
+                key = s["title"] if is_territory else _town_key(s)
+                n = len(joint[key]) if is_territory else len(per_key[key])
+                s["tag"] = None
                 if n > 1:
                     idx[key] = idx.get(key, 0) + 1
-                    s["head"] = f"{base} · mapa {idx[key]} de {n}"
+                    s["head"] = f"{s['title']} · mapa {idx[key]} de {n}"
                 else:
-                    s["head"] = base
+                    s["head"] = s["title"]
+            g["tag"] = None
             if len(secs) == 1:
                 s = secs[0]
-                if len(per_key[_town_key(s)]) > 1:
-                    g["head"], g["fresh"], g["tag"] = s["head"], True, None
+                key = s["title"] if is_territory else _town_key(s)
+                if (len(joint[key]) if is_territory else len(per_key[key])) > 1:
+                    g["head"], g["fresh"] = s["head"], True
                     for m in g["maps"]:
                         if m.get("label") == g["title"]:
                             m["label"] = g["head"]
-                else:
-                    g["tag"] = s["tag"]
     for b in blocks:
         done = set()
         for g in b["groups"]:
@@ -454,7 +455,7 @@ for c in site["cities"] + site.get("territories", []) + site.get("subpages", [])
         b["total"] = total
         BLOCK_TOTALS[(city["slug"], key)] = total
         CITY_NAMES[city["slug"]] = city["name"]
-        b["summary"] = b.get("summary") or ("Encara no hi ha rutes d'aquest curs" if not total else f"{total} rutes")
+        b["summary"] = b.get("summary") or ("Encara no hi ha rutes d'aquest curs" if not total else (f"{total} rutes" if total != 1 else "1 ruta"))
         b["tele"] = telegraph(b["groups"]) if total else "Encara no hi ha rutes d'aquest curs"
         if not is_subpage:
           (territory_summaries if is_territory else course_summaries)[key][city["slug"]] = {"text": b["summary"] if total else "Encara no hi ha rutes d'aquest curs. Pots caminar a prop de casa.", "has": bool(total)}

@@ -62,7 +62,7 @@
     </figure>
     {% endif %}
     <details class="routes" id="les-rutes">
-      <summary><span><strong>{{ pp.espais_title }}</strong><small>{{ pp.espais|length }} rutes</small></span>{{ icon('caret', 'faq__caret') }}</summary>
+      <summary><span><strong>{{ pp.espais_title }}</strong><small>{{ pp.espais|length }} {{ 'ruta' if pp.espais|length == 1 else 'rutes' }}</small></span>{{ icon('caret', 'faq__caret') }}</summary>
       <ol class="routes__list">
         {% for e in pp.espais %}
         <li class="route" id="{{ e.id }}">
