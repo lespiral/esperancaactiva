@@ -13,7 +13,6 @@
     <div class="hero__actions">
       {% if soon %}
       <a class="btn btn--light" href="#on-vols-caminar">{{ h.hero_actions.soon[0] }}</a>
-      <a class="btn btn--ghost-light" href="#t-avisem">{{ h.hero_actions.soon[1] }}</a>
       {% else %}
       <a class="btn btn--light" href="#que-et-porta-aqui">{{ h.hero_actions.open[0] }}</a>
       <a class="btn btn--ghost-light" href="#on-vols-caminar">{{ h.hero_actions.open[1] }}</a>
@@ -52,14 +51,14 @@
     <h2 class="band__title" id="h-how">{{ h.how_title }}</h2>
     {# Abans hi havia la llista dels 4 passos (h.how a data/site.json): ara la infografia en fa les vegades #}
     {% include "infografies/infografia-com-funciona.html" %}
-    <p class="band__after">{{ h.neighbourhood }}</p>
+    <p class="band__after">{{ h.how_after }}</p>
   </div>
 </section>
 
 <section class="band band--white band--wave band--wave-cream" id="que-et-porta-aqui" aria-labelledby="h-q1">
   <div class="wrap">
     <h2 class="band__title" id="h-q1">{{ h.q1 }}</h2>
-    {{ course_cards_art(site.courses, root, label=h.q1) }}
+    {{ course_cards_art(site.courses, root, label=h.q1, btn=h.course_btn) }}
     {% if soon and site.waitlist %}{{ waitlist(site.waitlist, site.waitlist.subject) }}{% endif %}
   </div>
 </section>
@@ -67,24 +66,25 @@
 <section class="band" id="on-vols-caminar" aria-labelledby="h-q2">
   <div class="wrap">
     <h2 class="band__title" id="h-q2">{{ h.q2 }}</h2>
-    <div class="walk">
-      <div class="band__intro">
+    <div class="band__intro">
       <p>{{ h.q2_text }}</p>
       <p>{{ h.q2_cities }}</p>
-      </div>
-      <div class="walk__art">
-        {% call art('mapa', root, 'arc--map') %}{% include "ilustracions/mapa.svg" %}{% endcall %}
-        {% if example_route %}<p class="walk__tag" aria-hidden="true">{{ icon('pin') }}<span>{{ example_route }}</span></p>{% endif %}
-      </div>
     </div>
     {{ mosaic(['carrer','jardi','cami'], root) }}
     {{ place_nav('tria-lloc', pt, root, site.place_nav, cls='placenav--center') }}
     {{ nearby(site.nearby, root) }}
-    <p class="band__after">{{ h.each_course }}</p>
   </div>
 </section>
 
-<section class="band band--green band--wave band--wave-cream" id="cada-curs-7-passes" aria-labelledby="h-seven">
+{# «No tens ganes, o no pots caminar?»: va a la mateixa franja verda que la foto de les mans amb la tassa (la secció de sota), just a sobre, perquè text i foto es llegeixin junts #}
+<section class="band band--green band--wave band--wave-cream band--rest" aria-labelledby="rest-h">
+  <div class="wrap">
+    <h2 class="rest__title" id="rest-h">{{ h.rest_title }}</h2>
+    <p class="rest__text">{{ h.rest_text }}</p>
+  </div>
+</section>
+
+<section class="band band--green band--after-rest" id="cada-curs-7-passes" aria-labelledby="h-seven">
   <div class="wrap">
     <div class="seven__head">
       <div class="seven__text seven__text--top">
