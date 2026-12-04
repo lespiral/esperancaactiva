@@ -1,0 +1,33 @@
+{
+  "exemple": true,
+  "nom": "Espai d'Exemple",
+  "escena": "entitat",
+  "retol": "Exemple de format: és la pàgina que veuria una persona a qui l'espai comparteix l'enllaç. Cap entitat hi col·labora encara.",
+  "etiqueta": "Una proposta de l'Espai d'Exemple",
+  "subtitol": "Escolta una pràctica guiada, camina una ruta a prop i fes un petit pas possible. Gratis i al teu ritme. No és teràpia ni substitueix cap atenció.",
+  "missatge": {
+    "titol": "Un missatge de l'Espai d'Exemple",
+    "nota": "Text d'exemple: cada espai escriu el seu",
+    "text": "Moltes persones passen per aquí en moments diferents de la vida. Si et ve de gust, et proposem un camí gratuït: una pràctica guiada i una caminada que surt de la porta de l'espai. Al teu ritme i sense cap compromís. No és teràpia ni substitueix cap atenció.",
+    "signatura": "L'equip de l'Espai d'Exemple"
+  },
+  "ruta": {
+    "origen": "espai",
+    "id": "pra-cui-001",
+    "titol": "Una caminada que surt de l'Espai d'Exemple",
+    "lloc": "al Prat"
+  },
+  "cursos": [
+    "dia",
+    "mon"
+  ],
+  "limits": {
+    "frase": "Si estàs passant un moment molt difícil, parla amb una persona de confiança o amb el teu CAP, o truca:",
+    "telefons": [
+      "061",
+      "024",
+      "112"
+    ]
+  },
+  "peu": "L'Espai d'Exemple comparteix aquest recurs. Camins d'Esperança [Activa] és una iniciativa de L'Espiral i Elara Social. L'espai no avala cap resultat."
+}

@@ -1,76 +1,84 @@
 {% extends "base.html" %}
-{% from "parts.html" import course_cards, therapy_box %}
-{# Pàgina d'un centre col·laborador (/centres/<slug>/). Es genera de data/centres/<slug>.json, que ha de dur "consentiment": true.
-   Ordre (pla «01 Pla - Pàgines per a entitats», apartat 5): benvinguda → «Fes la teva primera passa» (cursos) → rutes a prop del centre → com funciona → sobre el centre → límits. #}
+{% from "parts.html" import art, course_cards_art, route_item, map_box %}
+{# Pàgina d'un centre (/centres/<slug>/), 4 de desembre de 2026 (docs 66 i 67 del Gestor de disseny). Una sola plantilla per a tots els sectors:
+   cada sector és un fitxer de data/centres/<slug>.json i una escena (src/templates/ilustracions/centre-<escena>.svg).
+   Un centre real porta "consentiment": true. Un exemple porta "exemple": true (rètol visible, noindex, fora del sitemap i de la llista de centres) i mai "consentiment".
+   Ordre: rètol d'exemple → capçalera (sense botons) → missatge del centre → Què és l'Esperança Activa? → Com funciona → una caminada → cursos → límits → peu.
+   Textos compartits a data/site.json › centre_page; els del sector, al fitxer del centre. #}
 {% block content %}
-{% if centre.prova %}<div class="centre__prova" role="note"><div class="wrap">Pàgina de prova amb dades fictícies. No es publica.</div></div>{% endif %}
-<section class="pagehead pagehead--center pagehead--green">
-  <div class="wrap">
-    <p class="centre__id">
-      {% if centre.logo %}<img class="centre__logo" src="{{ root }}assets/img/centres/{{ centre.logo }}" alt="" width="44" height="44">{% endif %}
-      <span class="centre__badge">{{ ce.badge }} · {{ centre.ciutat }}</span>
-    </p>
-    <h1>{{ centre.nom }}</h1>
-    <p class="lead">{{ centre.benvinguda }}</p>
-    <p class="centre__actions">
-      <a class="btn btn--light" href="#cursos">{{ ce.courses_btn }}</a>
-      {% if centre.rutes %}<a class="btn btn--ghost-light" href="#rutes">{{ ce.routes_btn }}</a>{% endif %}
-    </p>
+{% if centre.exemple %}<div class="centre__prova" role="note"><div class="wrap">{{ centre.retol }}</div></div>{% endif %}
+<section class="hero hero--arc hero--centre">
+  <div class="wrap hero__in">
+    <div class="hero__text">
+      <p class="hero__kicker">{% if centre.logo %}<img class="centre__logo" src="{{ root }}assets/img/centres/{{ centre.logo }}" alt="" width="44" height="44">{% endif %}{{ centre.etiqueta }}</p>
+      <h1 class="hero__title">{{ ce.titular }}</h1>
+      <p class="hero__lead">{{ centre.subtitol }}</p>
+    </div>
+    {% call art('centre-' ~ centre.escena, root, 'arc--hero', eager=True) %}{% include "ilustracions/centre-" ~ centre.escena ~ ".svg" %}{% endcall %}
   </div>
 </section>
 
-<div class="wrap wrap--mid stack stack--bottom health">
-  <section id="cursos" aria-labelledby="h-courses">
-    <h2 class="health__h2" id="h-courses">{{ ce.courses_title }}</h2>
-    <p>{{ ce.courses_intro }}</p>
-    {{ course_cards(site.courses, root) }}
-  </section>
+<section class="band band--slim centre__band-msg" aria-labelledby="h-msg">
+  <div class="wrap wrap--mid">
+    <div class="centre__msg{% if centre.exemple %} centre__msg--exemple{% endif %}">
+      {% if centre.missatge.nota %}<p class="centre__msg-note">{{ centre.missatge.nota }}</p>{% endif %}
+      <h2 class="health__h2" id="h-msg">{{ centre.missatge.titol }}</h2>
+      <p class="centre__msg-text">{{ centre.missatge.text }}</p>
+      <p class="centre__msg-sign">{{ centre.missatge.signatura }}</p>
+      {% if centre.contacte %}<p class="centre__contact"><strong>{{ ce.contact_title }}:</strong>
+        {% if centre.contacte.email %}<a href="mailto:{{ centre.contacte.email }}">{{ centre.contacte.email }}</a>{% endif %}
+        {% if centre.contacte.telefon %} · <a href="tel:{{ centre.contacte.telefon|replace(' ', '') }}">{{ centre.contacte.telefon }}</a>{% endif %}</p>{% endif %}
+    </div>
+  </div>
+</section>
 
-  {% if centre.rutes %}
-  <section class="panel panel--plain" id="rutes" aria-labelledby="h-routes">
-    <h2 class="health__h2" id="h-routes">{{ ce.routes_title }}</h2>
-    <div class="routes"><ol class="routes__list">
-      {% for r in centre.rutes %}
-      <li class="route">
-        <span class="route__n" aria-hidden="true">{{ loop.index }}</span>
-        <div class="route__body">
-          <h3 class="route__name">{{ r.nom }}</h3>
-          {% if r.info %}<p class="route__info">{{ r.info }}</p>{% endif %}
-          {% if r.adreca %}<p class="route__addr">{{ icon('pin') }}<span>{{ r.adreca }}</span></p>{% endif %}
-          <div class="route__links">
-            {%- if r.mapa %}<a class="route__go" href="{{ r.mapa }}" target="_blank" rel="noopener" aria-label="{{ ce.routes_open }}: {{ r.nom }} (pestanya nova)">{{ icon('map') }}{{ ce.routes_open }}</a>{% endif -%}
-            {%- if r.wikiloc %}<a class="route__wl" href="{{ r.wikiloc }}" target="_blank" rel="noopener" aria-label="{{ ce.routes_wl }}: {{ r.nom }} (pestanya nova)">{{ icon('external') }}{{ ce.routes_wl }}</a>{% endif -%}
-          </div>
-        </div>
-      </li>
-      {% endfor %}
-    </ol></div>
-    <p class="health__more">{{ ce.routes_note }}</p>
-  </section>
-  {% endif %}
+<section class="band band--white" id="que-es-l-esperanca-activa" aria-labelledby="h-nus">
+  <div class="wrap">
+    <h2 class="band__title" id="h-nus">{{ h.nus_title }}</h2>
+    {% include "infografies/infografia-esperanca-activa.html" %}
+    {% if h.nus_lead %}<p class="lede">{{ h.nus_lead }}</p>{% endif %}
+  </div>
+</section>
 
-  <section id="com-funciona" aria-labelledby="h-how">
-    <h2 class="health__h2" id="h-how">{{ ce.how_title }}</h2>
-    <ol class="centre__steps">
-      {% for t, s in ce.how %}
-      <li class="card"><span class="route__n" aria-hidden="true">{{ loop.index }}</span><strong>{{ t|replace('{nom}', centre.nom) }}</strong><span>{{ s }}</span></li>
-      {% endfor %}
-    </ol>
-  </section>
+<section class="band" id="com-funciona" aria-labelledby="h-how">
+  <div class="wrap">
+    <h2 class="band__title" id="h-how">{{ h.how_title }}</h2>
+    {% include "infografies/infografia-com-funciona.html" %}
+  </div>
+</section>
 
-  {% if centre.sobre or centre.contacte %}
-  <section class="panel" id="sobre" aria-labelledby="h-about">
-    <h2 class="health__h2" id="h-about">{{ ce.about_title|replace('{nom}', centre.nom) }}</h2>
-    {% if centre.sobre %}<p>{{ centre.sobre }}</p>{% endif %}
-    {% if centre.web %}<p><a class="btn btn--soft" href="{{ centre.web }}" target="_blank" rel="noopener">{{ ce.about_web }}{{ icon('external', 'ext__i') }}</a></p>{% endif %}
-    {% if centre.contacte %}<p class="centre__contact"><strong>{{ ce.contact_title }}:</strong>
-      {% if centre.contacte.email %}<a href="mailto:{{ centre.contacte.email }}">{{ centre.contacte.email }}</a>{% endif %}
-      {% if centre.contacte.telefon %} · <a href="tel:{{ centre.contacte.telefon|replace(' ', '') }}">{{ centre.contacte.telefon }}</a>{% endif %}</p>{% endif %}
-  </section>
-  {% endif %}
+{% if centre.ruta_r %}
+<section class="band band--white" id="caminada" aria-labelledby="h-route">
+  <div class="wrap wrap--mid">
+    <p class="centre__eyebrow">{{ centre.ruta_etiqueta }}</p>
+    <h2 class="health__h2" id="h-route">{{ centre.ruta.titol }}</h2>
+    <div class="routes centre__route"><ol class="routes__list">{{ route_item(centre.ruta_r, 3) }}</ol></div>
+    {% if centre.ruta_mapa %}<div class="centre__map">{{ map_box(centre.ruta_mapa) }}</div>{% endif %}
+    {% if centre.ruta_path %}<p class="centre__go"><a class="btn btn--soft" href="{{ root }}{{ centre.ruta_path }}">{{ ce.route_btn }}</a></p>{% endif %}
+    <p class="health__more centre__route-note">{{ ce.route_note }}</p>
+  </div>
+</section>
+{% endif %}
 
-  {% if h.therapy %}{{ therapy_box(h.therapy) }}{% endif %}
+<section class="band" id="cursos" aria-labelledby="h-courses">
+  <div class="wrap">
+    <h2 class="band__title" id="h-courses">{{ ce.courses_title }}</h2>
+    {{ course_cards_art(centre.cursos_l, root, label=ce.courses_title, btn=h.course_btn) }}
+  </div>
+</section>
 
-  <p class="health__more centre__note">{{ centre.nom }} {{ ce.note }}</p>
-</div>
+<section class="band band--slim" id="si-ho-necessites" aria-labelledby="h-limits">
+  <div class="wrap wrap--mid">
+    <aside class="therapy therapy--solo" aria-labelledby="h-limits">
+      <h2 class="therapy__title" id="h-limits">{{ icon('lifebuoy') }}{{ ce.limits_title }}</h2>
+      <div class="therapy__crisis therapy__crisis--solo">
+        <p class="therapy__crisis-t">{{ centre.limits.frase }}</p>
+        <ul class="therapy__phones therapy__phones--{{ centre.limits.telefons|length }}">
+          {% for num in centre.limits.telefons %}<li><a class="therapy__tel" href="tel:{{ num }}"><span class="therapy__num">{{ num }}</span><span class="therapy__lbl">{{ ce.phones[num] }}</span></a></li>{% endfor %}
+        </ul>
+      </div>
+    </aside>
+    <p class="health__more centre__note">{{ centre.peu }}</p>
+  </div>
+</section>
 {% endblock %}

@@ -1,0 +1,33 @@
+{
+  "exemple": true,
+  "nom": "Servei Municipal d'Exemple",
+  "escena": "administracio",
+  "retol": "Exemple de format: és la pàgina que veuria una persona a qui el servei comparteix l'enllaç. Cap entitat hi col·labora encara.",
+  "etiqueta": "Una proposta del Servei Municipal d'Exemple",
+  "subtitol": "Escolta una pràctica guiada, camina una ruta a prop i fes un petit pas possible. Gratis i sense llista d'espera. No és teràpia ni substitueix cap servei públic.",
+  "missatge": {
+    "titol": "Un missatge del Servei Municipal d'Exemple",
+    "nota": "Text d'exemple: cada servei escriu el seu",
+    "text": "Sabem que hi ha moments de cansament, soledat o incertesa que no sempre és fàcil explicar. Des del servei volem compartir amb tu un recurs gratuït i sense llista d'espera: una pràctica guiada i una caminada que surt de la porta del servei. Pots fer-ho al teu ritme, sense cap tràmit. No és teràpia ni substitueix cap servei públic.",
+    "signatura": "L'equip del Servei Municipal d'Exemple"
+  },
+  "ruta": {
+    "origen": "espai",
+    "id": "pra-cui-001",
+    "titol": "Una caminada que surt del Servei Municipal d'Exemple",
+    "lloc": "al Prat"
+  },
+  "cursos": [
+    "cuidar",
+    "vida"
+  ],
+  "limits": {
+    "frase": "Si estàs passant un moment molt difícil, parla amb una persona de confiança o amb el teu CAP, o truca:",
+    "telefons": [
+      "061",
+      "024",
+      "112"
+    ]
+  },
+  "peu": "El Servei Municipal d'Exemple comparteix aquest recurs. Camins d'Esperança [Activa] és una iniciativa de L'Espiral i Elara Social. El servei no avala cap resultat."
+}

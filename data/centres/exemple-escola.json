@@ -1,0 +1,33 @@
+{
+  "exemple": true,
+  "nom": "Escola d'Exemple",
+  "escena": "escola",
+  "retol": "Exemple de format: és la pàgina que veuria una persona a qui l'escola comparteix l'enllaç. Cap entitat hi col·labora encara.",
+  "etiqueta": "Una proposta de l'Escola d'Exemple",
+  "subtitol": "Escolta una pràctica guiada, camina una ruta a prop i fes un petit pas possible. Per a mestres, educadors i famílies. Gratis i al teu ritme. No és teràpia.",
+  "missatge": {
+    "titol": "Un missatge de l'Escola d'Exemple",
+    "nota": "Text d'exemple: cada escola escriu el seu",
+    "text": "Sabem que cuidar dels altres deixa poc temps per a un mateix. Des de l'escola volem compartir amb tu un recurs gratuït per a persones adultes: una pràctica guiada i una caminada que surt de la porta de l'escola. Pots fer-ho al teu ritme i sense cap compromís. No és teràpia. Quan et vingui de gust, aquí ho tens.",
+    "signatura": "L'equip de l'Escola d'Exemple"
+  },
+  "ruta": {
+    "origen": "espai",
+    "id": "pra-cui-001",
+    "titol": "Una caminada que surt de l'Escola d'Exemple",
+    "lloc": "al Prat"
+  },
+  "cursos": [
+    "vida",
+    "cuidar"
+  ],
+  "limits": {
+    "frase": "Si estàs passant un moment molt difícil, parla amb una persona de confiança o amb el teu CAP, o truca:",
+    "telefons": [
+      "061",
+      "024",
+      "112"
+    ]
+  },
+  "peu": "L'Escola d'Exemple comparteix aquest recurs. Camins d'Esperança [Activa] és una iniciativa de L'Espiral i Elara Social. L'escola no avala cap resultat. De moment és un recurs per a persones adultes."
+}

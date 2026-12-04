@@ -849,21 +849,18 @@
   },
 
   "centre_page": {
-    "badge": "Centre col·laborador",
-    "routes_btn": "Veure les rutes",
-    "courses_btn": "Veure els cursos",
-    "courses_title": "Fes la teva primera passa",
-    "courses_intro": "Cursos en línia gratuïts de set passes cada un. Els cursos són en preparació; les rutes ja es poden fer.",
-    "routes_title": "Rutes a prop del centre",
-    "routes_open": "Obre el mapa",
-    "routes_wl": "Obre-la a Wikiloc",
-    "routes_note": "La fas sola i al teu ritme. Pots parar i reprendre-ho un altre dia.",
-    "how_title": "Com funciona",
-    "how": [["{nom} t'ho proposa", "A través de qui t'orienta"], ["Fas la pràctica", "Una pràctica guiada d'uns 15 minuts, a casa"], ["Camines des de la porta del centre", "Al teu ritme"], ["T'ho portes al dia a dia", "Un petit pas possible"]],
-    "about_title": "Sobre {nom}",
-    "about_web": "Visita la web del centre",
-    "contact_title": "Contacte del centre",
-    "note": "orienta cap a aquest recurs. Camins d'Esperança [Activa] és una iniciativa de L'Espiral i Elara Social. El centre no avala resultats de salut."
+    "titular": "Una pràctica, una caminada, un petit pas",
+    "route_label": "Ruta d'exemple",
+    "route_btn": "Veure la ruta",
+    "route_note": "El punt de sortida només és la referència de la ruta: no l'organitza ni la recomana.",
+    "courses_title": "Cursos gratuïts per fer a casa",
+    "limits_title": "Si ho necessites",
+    "phones": {
+      "061": "Salut Respon (només Catalunya)",
+      "024": "si penses en fer-te mal",
+      "112": "emergències"
+    },
+    "contact_title": "Contacte del centre"
   },
 
   "redirects": {
