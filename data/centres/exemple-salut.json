@@ -1,21 +1,25 @@
 {
   "exemple": true,
-  "nom": "Centre de Salut d'Exemple",
+  "nom": "Centre de Salut",
   "escena": "salut",
-  "retol": "Exemple de format: és la pàgina que veuria una persona a qui el centre comparteix l'enllaç. Cap entitat hi col·labora encara.",
-  "etiqueta": "Una proposta del Centre de Salut d'Exemple",
-  "subtitol": "Escolta una pràctica guiada, camina una ruta a prop i fes un petit pas possible. Gratis i al teu ritme. No és teràpia ni substitueix l'atenció sanitària.",
+  "retol": "Exemple de format: és la pàgina que veuria una persona a qui el centre comparteix l'enllaç.",
+  "etiqueta": "Una proposta del Centre de Salut",
+  "subtitol": {
+    "principal": "Escolta una pràctica guiada, camina una ruta a prop i fes un petit pas possible.",
+    "linia2": "Gratis i al teu ritme.",
+    "linia3": "No és teràpia ni substitueix l'atenció sanitària."
+  },
   "missatge": {
-    "titol": "Un missatge del Centre de Salut d'Exemple",
+    "titol": "Un missatge del Centre de Salut",
     "nota": "Text d'exemple: cada centre escriu el seu",
     "text": "Sabem que hi ha dies en què tot pesa una mica més. A més de l'atenció que reps aquí, volem compartir amb tu un recurs gratuït: una pràctica guiada i una caminada que surt de la porta del centre. Pots fer-ho al teu ritme i sense cap compromís. No és teràpia ni substitueix l'atenció que ja tens. Quan et vingui de gust, aquí ho tens.",
-    "signatura": "L'equip del Centre de Salut d'Exemple"
+    "signatura": "L'equip del Centre de Salut"
   },
   "ruta": {
     "origen": "ciutat",
     "ciutat": "el-prat",
     "id": "quan-la-vida-ruta-3",
-    "titol": "Una caminada que surt del Centre de Salut d'Exemple",
+    "titol": "Una caminada que surt del Centre de Salut",
     "lloc": "al Prat"
   },
   "cursos": [
@@ -30,5 +34,5 @@
       "112"
     ]
   },
-  "peu": "El Centre de Salut d'Exemple comparteix aquest recurs. Camins d'Esperança [Activa] és una iniciativa de L'Espiral i Elara Social. El centre no avala resultats de salut."
+  "peu": "El Centre de Salut comparteix aquest recurs. Camins d'Esperança [Activa] és una iniciativa de L'Espiral i Elara Social."
 }
