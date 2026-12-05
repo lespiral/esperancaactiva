@@ -16,9 +16,11 @@
     "signatura": "L'equip de l'Escola"
   },
   "ruta": {
-    "origen": "espai",
-    "id": "pra-cui-001",
-    "titol": "Una caminada que surt de l'Escola",
+    "origen": "ciutat",
+    "ciutat": "el-prat",
+    "id": "centres-educatius-1-ruta-24",
+    "ll": "41.32978,2.096961",
+    "titol": "Una caminada que surt de l'Escola Joan Maragall",
     "lloc": "al Prat"
   },
   "cursos": [
