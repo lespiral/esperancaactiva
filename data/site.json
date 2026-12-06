@@ -323,12 +323,11 @@
     "q1": "Què et porta aquí?",
     "q2": "On vols caminar?",
     "q2_text": "Cada ciutat, poble o comarca té el seu **mapa i les seves rutes**. **A prop de casa**. N'hi ha de molt curtes, d'uns 10 minuts, i de més llargues, de més d'una hora.",
-    "q2_cities": "Se n'aniran afegint més, curs a curs.",
     "each_course": "Cada curs té les seves rutes a cada lloc: el curs et dona la pràctica, i la ruta, el temps per caminar-la. No hi trobes el teu poble o la teva ciutat? Fes la caminada a prop de casa o en un lloc tranquil.",
     "how_after": "Tria un curs i, per a cada pas, una ruta a prop teu.",
     "course_btn": "Veure el curs",
     "rest_title": "No tens ganes, o no pots caminar?",
-    "rest_text": "No passa res. Fes la reflexió asseguda o assegut amb un te o un cafè, al lloc que prefereixis.",
+    "rest_text": "No passa res. Fes la reflexió amb un te o un cafè, al lloc on estiguis còmode.",
     "neighbourhood": "Cada ruta comença en un lloc del teu barri: un parc, un centre de salut, una entitat o una cooperativa que treballa el que et preocupa.",
     "how_title": "Com funciona",
     "how": [
