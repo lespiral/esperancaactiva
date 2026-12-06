@@ -411,6 +411,177 @@
     "kicker": "Pobles i comarques"
   },
 
+  "c15": {
+    "_nota": "Canvi 15 · Fase A (6/12/2026). Diccionari tipus → títol i descripció dels blocs, categories del desplegable «Tipus de lloc de sortida» i textos. Si surt un tipus de ruta que no és aquí, build.py s'atura. Les línies «origin» dels cursos 2–4 són esborrany del Gestor: pendents de revisió d'Aleix.",
+    "cats": [
+      {
+        "k": "parcs",
+        "label": "Parcs, jardins i places",
+        "title": "Parcs, jardins i places",
+        "desc": "surten de parcs, jardins i places"
+      },
+      {
+        "k": "naturals",
+        "label": "Espais naturals",
+        "title": "Espais naturals",
+        "desc": "surten d'espais naturals"
+      },
+      {
+        "k": "miradors",
+        "label": "Miradors",
+        "title": "Miradors",
+        "desc": "surten d'un mirador"
+      },
+      {
+        "k": "salut",
+        "label": "Centres de salut",
+        "title": "Centres de salut i rutes PAFES",
+        "desc": "surten de centres de salut o s'inspiren en les rutes del programa PAFES"
+      },
+      {
+        "k": "equip",
+        "label": "Centres cívics i equipaments",
+        "title": "Centres cívics i equipaments",
+        "desc": "surten d'equipaments i espais de trobada"
+      },
+      {
+        "k": "edu",
+        "label": "Escoles i centres educatius",
+        "title": "Centres educatius",
+        "desc": "surten de centres educatius"
+      },
+      {
+        "k": "ent",
+        "label": "Entitats i associacions",
+        "title": "Entitats i associacions",
+        "desc": "surten d'entitats, associacions i cooperatives"
+      },
+      {
+        "k": "programa",
+        "label": "Rutes «Caminant fem salut»",
+        "title": "Rutes «Caminant fem salut»",
+        "desc": "rutes més llargues, repartides per la ciutat"
+      }
+    ],
+    "tipus": {
+      "cap": {
+        "cat": "salut",
+        "title": "Centres de salut",
+        "desc": "surten d'un centre de salut",
+        "label": "Centre de salut"
+      },
+      "pafes": {
+        "cat": "salut",
+        "title": "Rutes saludables PAFES",
+        "desc": "inspirades en les rutes del programa PAFES",
+        "label": ""
+      },
+      "caminant-fem-salut": {
+        "cat": "programa",
+        "title": "Rutes «Caminant fem salut»",
+        "desc": "rutes més llargues, repartides per la ciutat",
+        "label": "Caminant fem salut"
+      },
+      "equipaments": {
+        "cat": "equip",
+        "title": "Centres cívics i equipaments",
+        "desc": "surten d'espais on la gent es troba i es dona suport",
+        "label": "Equipament"
+      },
+      "biblioteques-i-centres": {
+        "cat": "equip",
+        "title": "Biblioteques i centres cívics i culturals",
+        "desc": "espais públics de trobada i cultura",
+        "label": "Biblioteca o centre cívic"
+      },
+      "centres-educatius": {
+        "cat": "edu",
+        "title": "Centres educatius",
+        "desc": "surten d'escoles, instituts i altres centres educatius públics",
+        "label": "Centre educatiu"
+      },
+      "tercer-sector": {
+        "cat": "ent",
+        "title": "Entitats del Tercer Sector Social",
+        "desc": "espais on les persones s'acompanyen i es donen suport",
+        "label": "Entitat"
+      },
+      "economia-social": {
+        "cat": "ent",
+        "title": "Entitats d'economia social i solidària",
+        "desc": "cooperatives, associacions i fundacions",
+        "label": "Entitat d'economia social"
+      },
+      "cooperatives": {
+        "cat": "ent",
+        "title": "Cooperatives i economia solidària",
+        "desc": "espais on les persones treballen cooperant",
+        "label": "Cooperativa"
+      },
+      "parcs": {
+        "cat": "parcs",
+        "title": "Parcs, jardins i places",
+        "desc": "surten de parcs, jardins i places",
+        "label": "Parc, jardí o plaça"
+      },
+      "circuits-urbans": {
+        "cat": "parcs",
+        "title": "Circuits urbans",
+        "desc": "circuits curts pels barris, de 10 a 15 minuts caminant",
+        "label": "Circuit urbà"
+      },
+      "delta": {
+        "cat": "naturals",
+        "title": "Espais naturals del Delta",
+        "desc": "riu, maresma, basses i litoral",
+        "label": "Espai natural"
+      },
+      "miradors": {
+        "cat": "miradors",
+        "title": "Miradors",
+        "desc": "rutes curtes que surten d'un mirador i hi tornen",
+        "label": "Mirador"
+      }
+    },
+    "origin": {
+      "cuidar": "Surten de centres cívics, entitats i altres equipaments de la ciutat, llocs on la comunitat es troba i es cuida.",
+      "mon": "Surten d'espais naturals, miradors, parcs, jardins i places: llocs oberts on aturar-se i mirar el món que ens envolta.",
+      "dia": "Surten d'entitats d'economia social i cooperatives, llocs on es treballa i s'ajuda de manera col·lectiva."
+    },
+    "ui": {
+      "cards_title": "Tria el teu curs",
+      "see_n": [
+        "Veure la ruta",
+        "Veure les {n} rutes"
+      ],
+      "routes": [
+        "ruta",
+        "rutes"
+      ],
+      "tipus_label": "Tipus de lloc de sortida",
+      "tipus_question": "Des d'on vols començar a caminar?",
+      "tipus_all": "Tots els llocs",
+      "tipus_status": "Mostrant només: {tipus}.",
+      "mixed_title": "{n} rutes variades",
+      "mixed_desc": "surten de llocs diferents: {types}",
+      "empty": "Cap ruta d'aquest tipus en aquest curs.",
+      "empty_try": "Prova amb «Tots els llocs» o amb un altre tipus.",
+      "empty_btn": "Veure tots els llocs",
+      "more_close": "Veure'n menys",
+      "no_routes_card": "Encara no hi ha rutes d'aquest curs"
+    },
+    "js": {
+      "near_n": [
+        "{n} ruta propera",
+        "{n} rutes properes"
+      ],
+      "tipus_none": "Cap ruta d'aquest tipus en aquest curs.",
+      "tipus_try": "Prova amb «Tots els llocs» o amb un altre tipus.",
+      "tipus_btn": "Veure tots els llocs",
+      "wikiloc": "Obre-la a Wikiloc",
+      "tipus_title": "{n} properes · {tipus}"
+    }
+  },
   "nearby": {
     "title": "Troba les rutes més properes a tu",
     "intro": "Fes servir la teva ubicació o escriu una adreça i et mostrem, per a cada curs, les rutes que comencen més a prop.",
