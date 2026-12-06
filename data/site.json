@@ -463,6 +463,7 @@
     "centros_name": "Rutes des de centres educatius",
     "routes_centros": ["1 ruta des de centres educatius", "{n} rutes des de centres educatius"],
     "foot_centros": "I {n} rutes més que surten de centres educatius públics.",
+    "courses": ["1 curs", "{n} cursos"],
     "routes": ["1 ruta", "{n} rutes"],
     "towns": ["1 poble o ciutat", "{n} pobles i ciutats"],
     "units": [["1 província", "{n} províncies"], ["1 comarca", "{n} comarques"]]
