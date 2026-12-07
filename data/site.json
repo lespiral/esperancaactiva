@@ -83,7 +83,8 @@
   ],
 
   "subpages": [
-    {"slug": "barcelona/taula-tercer-sector", "file": "barcelona-taula", "name": "Barcelona · Taula del Tercer Sector", "icon": "buildings"}
+    {"slug": "barcelona/taula-tercer-sector", "file": "barcelona-taula", "name": "Barcelona · Taula del Tercer Sector", "icon": "buildings"},
+    {"slug": "barcelona/centres-educatius", "file": "barcelona-centres", "name": "Barcelona · Centres educatius", "icon": "buildings"}
   ],
   "landing": {
     "slug": "benvinguda",

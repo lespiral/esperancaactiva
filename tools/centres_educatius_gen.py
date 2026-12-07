@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
 """Rutes del curs «Quan cuidar-nos és una tasca col·lectiva» (bloc `cuidar`) des de centres educatius públics:
-451 centres de 17 comarques (Alt Camp, Alt Urgell, Berguedà, Cerdanya, Conca de Barberà, Garrigues, Garrotxa, Moianès,
-Pallars Jussà, Pallars Sobirà, Pla de l'Estany, Priorat, Ribera d'Ebre, Ripollès, Segarra, Solsonès i Terra Alta).
+Lots 1 a 8 (30/11 i abans): comarques de fora de l'àrea metropolitana. Lots 9 a 14 (6/12): Baix Llobregat, Barcelonès,
+Maresme i Garraf, Segrià, Vallès Oriental i Vallès Occidental (1.987 centres públics, 205 mapes).
+
+- Barcelona (439 rutes, 10 districtes): subpàgina pròpia /barcelona/centres-educatius/ (data/barcelona-centres.json), amb un enllaç
+  des del bloc `cuidar` de /barcelona/. L'Hospitalet: bloc `cuidar` nou. El Prat: part nova al bloc `cuidar`.
 
 - Berga, Ripoll, Olot i la Seu d'Urgell (pàgines pròpies): part nova «Rutes des de centres educatius» al bloc `cuidar`
   (la resta del bloc no es toca; només es refan el `summary` i el `text` del bloc, pels comptes).
@@ -29,9 +32,9 @@ NOTICE = {"title": "Traçats orientatius", "html": [
     "Algunes rutes tornen per una part del mateix camí (la fitxa de cada ruta ho diu). Camina amb atenció al trànsit i a l'estat dels camins. "
     "El centre només és el punt de sortida de la ruta: no l'organitza ni la recomana.", LINK]}
 TXT = "Surten de centres educatius públics (escoles, instituts, llars d'infants, escoles de música i d'adults): espais on la gent aprèn, es troba i fa comunitat. Tria el centre que tinguis més a prop i fes-hi el temps de reflexió de cada passa. El centre només és el punt de sortida de la ruta: no l'organitza ni la recomana."
-CITY_FILE = {"berga": "berga", "ripoll": "ripoll", "olot": "olot", "seu": "la-seu-d-urgell", "vic": "vic"}
-CITY_NAME = {"berga": "Berga", "ripoll": "Ripoll", "olot": "Olot", "seu": "la Seu d'Urgell", "vic": "Vic"}
-CITY_DE = {"berga": "de Berga", "ripoll": "de Ripoll", "olot": "d'Olot", "seu": "de la Seu d'Urgell", "vic": "de Vic"}
+CITY_FILE = {"berga": "berga", "ripoll": "ripoll", "olot": "olot", "seu": "la-seu-d-urgell", "vic": "vic", "el-prat": "el-prat"}
+CITY_NAME = {"berga": "Berga", "ripoll": "Ripoll", "olot": "Olot", "seu": "la Seu d'Urgell", "vic": "Vic", "el-prat": "El Prat de Llobregat", "l-hospitalet": "L'Hospitalet de Llobregat"}
+CITY_DE = {"berga": "de Berga", "ripoll": "de Ripoll", "olot": "d'Olot", "seu": "de la Seu d'Urgell", "vic": "de Vic", "el-prat": "del Prat de Llobregat"}
 
 
 def slug(s):
@@ -51,7 +54,7 @@ def info(r):
 
 
 def route(r, n):
-    x = {"n": n, "name": r["nom"], "info": info(r)}
+    x = {"n": n, "tipus": PID, "name": r["nom"], "info": info(r)}   # Canvi 18: `tipus` just després de `n`
     if r["adreca"]: x["address"] = r["adreca"]
     x["desc"] = r["desc"]
     if r["wikiloc"]: x["wikiloc"] = f"https://ca.wikiloc.com/wikiloc/view.do?id={r['wikiloc']}"   # 17004992: només a My Maps
@@ -169,6 +172,9 @@ def territory(page):
 
 used_n = {}
 SEE = {"catalunya-central": ["berga", "vic"], "alt-pirineu-i-aran": ["seu"], "terres-gironines": ["olot", "ripoll"]}
+SEE_NEW = {   # lots 9–14: pàgines pròpies de la zona (el Prat i l'Hospitalet; Barcelona no és de la comarca de Barcelonès Nord)
+    "baix-llobregat": [{"text": "El Prat de Llobregat té pàgina pròpia, amb les rutes d'aquest curs.", "city": "el-prat", "course": "cuidar"}],
+    "barcelones-nord": [{"text": "L'Hospitalet de Llobregat té pàgina pròpia, amb les rutes d'aquest curs.", "city": "l-hospitalet", "course": "cuidar"}]}
 TERR_REGION = {
     "alt-pirineu-i-aran": "Alt Urgell (sense la Seu d'Urgell), Alta Ribagorça, Cerdanya, Pallars Jussà i Pallars Sobirà",
     "catalunya-central": "Bages, Berguedà (sense Berga), Lluçanès, Moianès, Osona (sense Vic) i Solsonès",
@@ -176,7 +182,8 @@ TERR_REGION = {
     "terres-de-l-ebre": "Baix Ebre, Montsià, Ribera d'Ebre i Terra Alta",
     "terres-gironines": "Alt Empordà, Garrotxa (sense Olot), Gironès, Pla de l'Estany, Ripollès (sense Ripoll) i Selva",
 }
-for page in ("alt-pirineu-i-aran", "anoia-penedes-i-garraf", "catalunya-central", "camp-de-tarragona", "ponent", "terres-de-l-ebre", "terres-gironines"):
+for page in ("alt-pirineu-i-aran", "anoia-penedes-i-garraf", "catalunya-central", "camp-de-tarragona", "ponent", "terres-de-l-ebre", "terres-gironines",
+             "baix-llobregat", "barcelones-nord", "maresme", "valles-oriental", "valles-occidental"):
     used_n.clear()
     res = territory(page)
     if res is None: continue
@@ -184,6 +191,7 @@ for page in ("alt-pirineu-i-aran", "anoia-penedes-i-garraf", "catalunya-central"
     if not extended:
         b["see_also"] = [{"text": f"{CITY_NAME[c][0].upper() + CITY_NAME[c][1:]} té pàgina pròpia, amb {sum(1 for r in by_page[c])} rutes d'aquest curs.", "city": c if c != "seu" else "la-seu-d-urgell", "course": "cuidar"}
                          for c in SEE.get(page, [])]
+        b["see_also"] += SEE_NEW.get(page, [])
         if not b["see_also"]: del b["see_also"]
         pos = max((i + 1 for i, x in enumerate(d["blocks"]) if x["course"] == "dia"), default=0)   # ordre dels cursos: dia, cuidar, mon
         d["blocks"].insert(pos, b)
@@ -251,6 +259,17 @@ for key, fname in CITY_FILE.items():
     tot_n = sum(c for c, _, _ in desc)
     b["summary"] = (f"{tot_n} rutes des d'equipaments, entitats socials, biblioteques i centres educatius" if len(desc) > 3
                     else f"{tot_n} rutes des d'entitats del Tercer Sector Social, biblioteques i centres educatius")
+    if key == "el-prat":   # parts: equipaments municipals, entitats del Tercer Sector Social i centres educatius
+        assert [p["id"] for p in b["parts"]] == ["equipaments", "tercer-sector", PID]
+        c_eq, c_ts = (sum(len(g["routes"]) for g in p["groups"]) for p in b["parts"][:2])
+        km_ts = [float(r["info"].split(" km")[0].replace(",", ".")) for g in b["parts"][1]["groups"] for r in g["routes"]]
+        b["text"] = (f"Hi ha tres tipus de rutes: {c_eq} rutes que surten d'equipaments municipals, {c_ts} rutes circulars, {cuina(min(km_ts), max(km_ts))}, "
+                     f"que surten d'entitats del Tercer Sector Social i {nn} rutes circulars, {cuina(min(kms), max(kms))}, que surten de centres educatius públics. "
+                     "Totes comencen i acaben al mateix lloc.")
+        b["summary"] = f"{c_eq + c_ts + nn} rutes des d'equipaments, entitats socials i centres educatius"
+        a_ = "7 des dels equipaments i 13 des d'entitats del Tercer Sector Social;"
+        assert a_ in d["summary"], d["summary"]
+        d["summary"] = d["summary"].replace(a_, f"{c_eq} des dels equipaments, {c_ts} des d'entitats del Tercer Sector Social i {nn} des de centres educatius;")
     path.write_text(json.dumps(d, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     cur = inicis.setdefault(fname, {})
     last = max((k for k in cur if k.startswith(ANCHOR + "-ruta-")), key=lambda k: list(cur).index(k))
@@ -260,6 +279,112 @@ for key, fname in CITY_FILE.items():
         if k == last: newc.update(ids)
     inicis[fname] = newc
     print(CITY_NAME[key], nn, "rutes noves; n =", new[0]["n"], "–", new[-1]["n"], "· grups:", len(out_groups))
+
+
+
+def mapnum(mp): return int(re.search(r"mapa (\d+) de", mp).group(1))
+
+
+def kmrange(rs):
+    km = [float(r["km"]) for r in rs]
+    return min(km), max(km), min(int(r["cam_min"]) for r in rs), max(int(r["cam_max"]) for r in rs)
+
+
+# ---------- L'Hospitalet: bloc `cuidar` nou ----------
+def hospitalet():
+    fname = "l-hospitalet"
+    path = ROOT / f"data/{fname}.json"
+    d = json.loads(path.read_text(encoding="utf-8"))
+    if any(b["course"] == "cuidar" for b in d["blocks"]):
+        print("L'Hospitalet : ja hi és; res a fer"); return
+    rs = by_page[fname]
+    ids, groups, n = {}, [], 0
+    for gi, mp in enumerate(sorted({r["mapa"] for r in rs}, key=mapnum), 1):
+        here = sorted([r for r in by_map[mp] if r["pagina"] == fname], key=lambda r: int(r["capa"]))
+        meta = map_meta(by_map[mp]); gid = f"{PID}-{gi}"; routes = []
+        for r in here:
+            n += 1; routes.append(route(r, n)); ids[f"{gid}-ruta-{n}"] = f"{r['lat']},{r['lon']}"
+        tot_maps = re.search(r"de (\d+)", mp).group(1)
+        groups.append({"id": gid, "title": f"Mapa {mapnum(mp)} de {tot_maps} ({len(routes)} {'ruta' if len(routes) == 1 else 'rutes'})",
+                       "maps": [meta | {"routes": [x["n"] for x in routes]}], "routes": routes})
+    lo, hi, a, b2 = kmrange(rs)
+    blk = {"course": "cuidar",
+           "text": f"{n} rutes circulars, {cuina(lo, hi)} (uns {a}–{b2} minuts caminant). " + TXT,
+           "summary": f"{n} rutes des de centres educatius", "notice": NOTICE, "groups": groups}
+    pos = max((i + 1 for i, x in enumerate(d["blocks"]) if x["course"] == "dia"), default=0)
+    d["blocks"].insert(pos, blk)
+    d["summary"] = f"{d['summary'].rstrip('.')} i {n} des de centres educatius públics."
+    path.write_text(json.dumps(d, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    put_inicis(fname, ids)
+    print("L'Hospitalet", n, "rutes noves; grups:", len(groups))
+
+
+hospitalet()
+
+# ---------- Barcelona: subpàgina /barcelona/centres-educatius/ ----------
+DISTRICTES = ["Ciutat Vella", "Eixample", "Sants-Montjuïc", "Les Corts", "Sarrià-Sant Gervasi", "Gràcia", "Horta-Guinardó", "Nou Barris", "Sant Andreu", "Sant Martí"]
+SUB = "barcelona/centres-educatius"
+
+
+def barcelona():
+    rs = by_page["barcelona"]
+    out = ROOT / "data/barcelona-centres.json"
+    by_d = defaultdict(lambda: defaultdict(list))
+    for r in rs:
+        m = re.match(r"Barcelona · (.+?) · mapa (\d+) de (\d+)$", r["mapa"])
+        dist = m[1].replace(" - ", "-"); assert dist in DISTRICTES, dist
+        by_d[dist][r["mapa"]].append(r)
+    groups, ids, tot = [], {}, 0
+    for dist in DISTRICTES:
+        n = 0
+        maps = sorted(by_d[dist], key=mapnum)
+        for k, mp in enumerate(maps, 1):
+            here = sorted(by_d[dist][mp], key=lambda r: int(r["capa"]))
+            gid = f"{slug(dist)}-{k}"; routes = []; n0 = n + 1
+            for r in here:
+                n += 1; routes.append(route(r, n)); ids[f"{gid}-ruta-{n}"] = f"{r['lat']},{r['lon']}"
+            meta = map_meta(by_map[mp]) | {"label": f"{dist}: rutes {n0} a {n}", "title": f"Barcelona · {dist} · centres educatius ({k}/{len(maps)})"}
+            groups.append({"id": gid, "title": f"{dist} · rutes {n0} a {n}", "district": dist, "maps": [meta], "routes": routes})
+        tot += n
+    assert tot == len(rs)
+    lo, hi, a, b2 = kmrange(rs)
+    data = {"slug": SUB, "name": "Barcelona · Centres educatius", "region": "Barcelonès",
+            "title": "Rutes des de centres educatius públics de Barcelona",
+            "summary": f"{tot} rutes des de centres educatius públics",
+            "intro": "Rutes circulars a peu que surten de centres educatius públics de Barcelona, dels 10 districtes. Tria el teu districte o busca un centre pel nom.",
+            "blocks": [{"course": "cuidar",
+                        "text": f"{tot} rutes circulars, {cuina(lo, hi)} (uns {a}–{b2} minuts caminant). " + TXT,
+                        "summary": f"{tot} rutes des de centres educatius públics",
+                        "zones": {"by": "district"},
+                        "filter": {"label": "Busca un centre", "placeholder": "Escriu el nom del centre", "empty": "Cap centre coincideix amb la cerca.", "count": "{n} centres"},
+                        "see_also": [{"text": "Torna a Barcelona", "city": "barcelona", "course": "cuidar"}],
+                        "notice": NOTICE, "groups": groups}]}
+    out.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    inicis[SUB] = ids
+    # enllaç des del bloc `cuidar` de /barcelona/ (una sola vegada)
+    bp = ROOT / "data/barcelona.json"
+    bd = json.loads(bp.read_text(encoding="utf-8"))
+    blk = next(b for b in bd["blocks"] if b["course"] == "cuidar")
+    if not any(s.get("href") == SUB + "/" for s in blk.get("see_also", [])):
+        blk.setdefault("see_also", []).append({"text": f"{tot} rutes més, des de centres educatius públics: veure-les", "href": SUB + "/"})
+        bp.write_text(json.dumps(bd, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    # entrada a site.json (subpàgines) i parella a hreflang.json
+    sp = ROOT / "data/site.json"; st = sp.read_text(encoding="utf-8")
+    if f'"slug": "{SUB}"' not in st:
+        a0 = '{"slug": "barcelona/taula-tercer-sector", "file": "barcelona-taula", "name": "Barcelona · Taula del Tercer Sector", "icon": "buildings"}'
+        assert a0 in st
+        st = st.replace(a0, a0 + ',\n    {"slug": "%s", "file": "barcelona-centres", "name": "Barcelona · Centres educatius", "icon": "buildings"}' % SUB)
+        sp.write_text(st, encoding="utf-8")
+    hp = ROOT / "data/hreflang.json"; ht = hp.read_text(encoding="utf-8")
+    pr = '["barcelona/taula-tercer-sector", "barcelona/taula-tercer-sector"],'
+    if SUB not in ht:
+        assert pr in ht
+        ht = ht.replace(pr, pr + f'\n    ["{SUB}", "{SUB}"],')
+        hp.write_text(ht, encoding="utf-8")
+    print("Barcelona", tot, "rutes;", len(groups), "mapes")
+
+
+barcelona()
 
 ini_p.write_text(dump_inicis(inicis), encoding="utf-8")
 
