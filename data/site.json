@@ -371,7 +371,7 @@
     "entities": {
       "kicker": "Per a entitats",
       "title": "El vostre espai pot ser un punt de partida",
-      "text": "Si sou un centre de salut, una escola, un servei municipal, una cooperativa o un col·lectiu, podeu orientar cap a aquests cursos i rutes. Estem començant i busquem els primers centres col·laboradors.",
+      "text": "Si sou un centre de salut, una escola, un servei municipal, una cooperativa o un col·lectiu, podeu orientar cap a aquests cursos i rutes.",
       "pending": "La primera conversa és sense compromís: us expliquem com ho faríem al vostre espai.",
       "buttons": [["Veure què us proposem", "https://elarasocial.com/entitats/camins/", true], ["Veure els centres col·laboradors", "centres-colaboradors/"]],
       "external_note": "s'obre a Elara Social"
@@ -1008,14 +1008,13 @@
     "kicker": "Camins d'Esperança [Activa]",
     "title": "Centres col·laboradors",
     "lead": "Espais que orienten cap a Camins d'Esperança [Activa].",
-    "empty": "Encara no hi ha centres col·laboradors. Estem començant.",
     "list_title": "Centres col·laboradors",
     "list_visit": "Veure la pàgina del centre",
     "promoters_title": "Espais promotors",
     "promoters_intro": "Els espais promotors són els que impulsen el projecte.",
     "promoters": ["pra-cui-001", "pra-cui-002"],
     "promoters_map_btn": "Obre el mapa de les rutes",
-    "first_btn": "Voleu que el vostre centre sigui el primer?",
+    "first_btn": "Voleu que el vostre espai sigui centre col·laborador?",
     "first_url": "https://elarasocial.com/entitats/camins/#centre-colaborador",
     "first_note": "s'obre a Elara Social"
   },

@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% from "parts.html" import page_head %}
 {# Centres col·laboradors (/centres-colaboradors/), 22 de novembre de 2026. Textos a data/site.json › centres_page.
-   Sense cap centre publicat: «Encara no hi ha centres col·laboradors». Els centres surten de data/centres/<slug>.json (amb consentiment). #}
+   Sense cap centre publicat: no es mostra cap llista (només la capçalera i els espais promotors). Els centres surten de data/centres/<slug>.json (amb consentiment). #}
 {% block content %}
 {{ page_head(cp.kicker, cp.title, cp.lead, green=True) }}
 
@@ -16,7 +16,7 @@
     </ul>
     {% else %}
     <h2 class="sr-only" id="h-centres">{{ cp.list_title }}</h2>
-    <p class="callout">{{ icon('check') }}<span>{{ cp.empty }}</span></p>
+    {% if cp.empty %}<p class="callout">{{ icon('check') }}<span>{{ cp.empty }}</span></p>{% endif %}
     {% endif %}
   </section>
 

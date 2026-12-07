@@ -1163,7 +1163,7 @@ render("afins.html", "entitats-i-espais-afins", section="entitats", page_title="
 # Centres col·laboradors: la pàgina de llista (amb els espais promotors) i una pàgina per centre
 _ap = site_t["afins_page"]
 _promoters = [next(e for e in _ap["espais"] if e["id"] == i) for i in site["centres_page"]["promoters"]]
-render("centres.html", "centres-colaboradors", section="entitats", page_title=site["centres_page"]["title"], page_description="Centres que col·laboren amb Camins d'Esperança [Activa]. Encara no n'hi ha cap: estem començant.", cp=site_t["centres_page"], ap=_ap, promoters=_promoters, centres=CENTRES)
+render("centres.html", "centres-colaboradors", section="entitats", page_title=site["centres_page"]["title"], page_description="Centres que col·laboren amb Camins d'Esperança [Activa].", cp=site_t["centres_page"], ap=_ap, promoters=_promoters, centres=CENTRES)
 for _c in CENTRES + EXEMPLES:
     _p = f"centres/{_c['slug']}"
     render("centre.html", _p, section="entitats", page_title=_c["etiqueta"], page_description=_c["subtitol_text"], centre=_c, ce=site_t["centre_page"],
