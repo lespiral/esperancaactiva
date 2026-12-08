@@ -303,6 +303,43 @@
   },
 
   "mosaic_close": "Comences escoltant i continues caminant: el camí es fa a poc a poc, al teu ritme.",
+  "photos": {
+    "hero": {
+      "stem": "parc",
+      "w": 1920,
+      "h": 915,
+      "pos": "50% 50%",
+      "alt": "Una persona asseguda en un banc d'un parc, amb auriculars, i una altra que camina pel camí"
+    },
+    "vida": {
+      "stem": "terrassa",
+      "w": 1920,
+      "h": 1076,
+      "pos": "70% 50%",
+      "alt": "Una persona asseguda a la terrassa d'un bar, amb auriculars, d'esquena; de fons, l'ajuntament"
+    },
+    "cuidar": {
+      "stem": "dones",
+      "w": 1920,
+      "h": 1122,
+      "pos": "50% 60%",
+      "alt": "Un grup de dones caminant juntes per una plaça del barri"
+    },
+    "mon": {
+      "stem": "riu",
+      "w": 1920,
+      "h": 1072,
+      "pos": "75% 55%",
+      "alt": "Una persona asseguda en un banc mirant el riu i una fàbrica amb xemeneia"
+    },
+    "dia": {
+      "stem": "bus",
+      "w": 1920,
+      "h": 1072,
+      "pos": "50% 55%",
+      "alt": "Gent esperant l'autobús de matinada a la parada del barri"
+    }
+  },
   "visuals": {
     "_nota": "Imatges de la portada. Cada clau té una il·lustració SVG com a reserva. Per posar-hi una foto: copia-la a src/img/ i escriu 'src' (webp o jpg, menys de 200 KB), 'alt', i si cal 'src_m' (versió de mòbil), 'w' i 'h', 'pos' (object-position) i 'caption' (peu, només al mosaic). Hero: 'foto': false torna a la il·lustració (la foto es manté a la configuració). Claus: hero, vida, cuidar, mon, dia, mapa, entitats, carrer, jardi, cami, mans.",
     "hero": {"src": "ambient/parc-hero.webp", "src_m": "ambient/parc-hero-m.webp", "w": 840, "h": 1046, "pos": "50% 55%", "foto": true, "alt": "Camí de grava per un parc de ciutat amb arbres i bancs"},
@@ -355,6 +392,7 @@
     ],
     "nus_title": "Què és l'Esperança Activa?",
     "nus_lead": "**L'Esperança Activa** és mirar de cara allò que ens preocupa i triar un pas concret. No és optimisme ni esperar que tot vagi bé.",
+    "hero": {"small": "Atura't, reflexiona i fes un pas.", "lead": "Set passes per reconnectar amb tu, amb els altres i amb el món, i cultivar una esperança que es transforma en acció.", "line": "Pràctiques guiades i caminades de proximitat. Accés gratuït."},
     "hero_actions": {
       "soon": ["Troba una ruta a prop teu"],
       "open": ["Tria el teu curs", "Tria on vols caminar"]
@@ -388,7 +426,8 @@
 
   "courses_page": {
     "title": "Els cursos",
-    "intro": "Tria el tema que et preocupa. Cada curs és **gratuït**, té **7 passes** i les seves **rutes a peu**."
+    "intro": "Tria el tema que et preocupa. Cada curs és **gratuït**, té **7 passes** i les seves **rutes a peu**.",
+    "hint": "Toca un curs per veure de què va."
   },
 
   "cities_page": {
