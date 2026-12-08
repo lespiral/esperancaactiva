@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "parts.html" import art, course_cards_photo, route_item, map_box %}
+{% from "parts.html" import art, photo, course_cards_photo, route_item, map_box %}
 {# Pàgina d'un centre (/centres/<slug>/), 4 de desembre de 2026 (docs 66 i 67 del Gestor de disseny). Una sola plantilla per a tots els sectors:
    cada sector és un fitxer de data/centres/<slug>.json i una escena (src/templates/ilustracions/centre-<escena>.svg).
    Un centre real porta "consentiment": true. Un exemple porta "exemple": true (rètol visible, noindex, fora del sitemap i de la llista de centres) i mai "consentiment".
@@ -18,7 +18,7 @@
         <p class="hero__l3">{{ centre.subtitol.linia3 }}</p>
       </div>
     </div>
-    {% call art('centre-' ~ centre.escena, root, 'arc--hero', eager=True) %}{% include "ilustracions/centre-" ~ centre.escena ~ ".svg" %}{% endcall %}
+    {% if (site.photos or {}).get('centre-' ~ centre.escena) %}<div class="hero__photo">{{ photo('centre-' ~ centre.escena, root, '(max-width: 899px) 92vw, 520px', eager=True) }}</div>{% else %}{% call art('centre-' ~ centre.escena, root, 'arc--hero', eager=True) %}{% include "ilustracions/centre-" ~ centre.escena ~ ".svg" %}{% endcall %}{% endif %}
   </div>
 </section>
 
