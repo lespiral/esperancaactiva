@@ -304,6 +304,7 @@
 
   "mosaic_close": "Comences escoltant i continues caminant: el camí es fa a poc a poc, al teu ritme.",
   "photos": {
+    "centre-administracio": {"stem": "centre-administracio", "w": 2752, "h": 1536, "pos": "50% 50%", "alt": "L'entrada d'un edifici municipal, amb persones que hi arriben caminant o parlen davant la porta"},
     "centre-escola": {"stem": "centre-escola", "w": 2752, "h": 1536, "pos": "50% 50%", "alt": "L'entrada d'una escola del barri, amb un grup d'adults parlant davant la porta"},
     "centre-salut": {"stem": "centre-salut", "w": 2752, "h": 1536, "pos": "50% 50%", "alt": "L'entrada d'un centre de salut del barri, amb gent que hi arriba caminant i una persona asseguda en un banc"},
     "centre-entitat": {"stem": "centre-entitat", "w": 2752, "h": 1536, "pos": "50% 50%", "alt": "Una sala comunitària amb cadires en cercle i persones que hi arriben o s'hi asseuen"},
