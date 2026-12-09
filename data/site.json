@@ -236,45 +236,38 @@
       "gains_end": "Al final, no necessàriament hauràs resolt el problema que et preocupa. Però pots haver canviat la posició des de la qual t'hi relaciones: amb una mica més d'espai, suport, claredat i possibilitat de resposta."
     },
     {
-      "key": "comu",
-      "slug": "el-que-es-de-tots",
-      "anchor": "quan-el-que-es-de-tots",
-      "title": "Quan el que és de tots t'importa",
-      "short": "[PENDENT]",
-      "subtitle": "Un curs en línia per escoltar què t'importa i fer un primer pas, per petit que sigui.",
-      "card": "Allò que cuidem entre tots i t'importa: salut, escola, igualtat, drets de les persones i altres coses teves.",
-      "use": "[PENDENT]",
-      "origin_generic": "[PENDENT]",
-      "passes_lead": "[PENDENT]",
-      "icon": "heart",
-      "soon": true,
-      "disponible": false,
-      "inscripcio": {
-        "ca": "",
-        "es": ""
-      },
-      "for_lead": "[PENDENT]",
-      "for_list": [
-        "[PENDENT]"
-      ],
-      "gains_intro": "[PENDENT]",
-      "gains": [
-        "[PENDENT]"
-      ],
-      "proposta": true,
-      "only_with_routes": true,
-      "pendents": [
-        "textos aprovats (paràgraf d'entrada, És per a tu si…, Què et pot aportar)",
-        "preu i si és gratuït",
-        "data d'obertura",
-        "slug definitiu",
-        "textos de cada passa",
-        "rutes del curs (cap poble)",
-        "il·lustració del curs",
-        "drets i procedència de la foto (persones generades amb IA: no presentar-les com a participants reals)",
-        "nom curt (short)"
-      ]
-    }
+        "key": "comu",
+        "slug": "el-que-es-de-tots",
+        "anchor": "quan-el-que-es-de-tots",
+        "title": "Quan el que és de tots t'importa",
+        "short": "El que és de tots",
+        "subtitle": "Un curs en línia per escoltar què t'importa i fer un primer pas, per petit que sigui.",
+        "card": "Allò que cuidem entre tots i t'importa: salut, escola, igualtat, drets de les persones i altres coses teves.",
+        "use": "Per a allò que cuidem entre tots i t'importa: salut, escola, igualtat, drets de les persones i altres coses teves.",
+        "origin_generic": "",
+        "passes_lead": "Què és el que no voldries que es perdés? Potser una sanitat o una escola per a tothom, la igualtat, els drets de les persones LGBTIQ+, les polítiques feministes, o una altra cosa que només és teva. Aquest curs no et diu què ha d'importar-te: t'ajuda a posar-hi paraules i a trobar un primer pas. Pots venir amb la teva causa, sigui quina sigui.",
+        "icon": "heart",
+        "soon": true,
+        "disponible": false,
+        "inscripcio": {
+          "ca": "",
+          "es": ""
+        },
+        "for_lead": "",
+        "for_list": [
+          "Hi ha alguna cosa que cuidem entre tots (la salut, l'escola, la igualtat, els drets de les persones…) que t'importa i et preocupa.",
+          "Vols fer alguna cosa petita i possible, i no saps per on començar.",
+          "Prefereixes no carregar-ho tot tu sol o sola."
+        ],
+        "gains_intro": "",
+        "gains": [
+          "Reconèixer què t'importa de veritat.",
+          "Notar qui et sosté i amb qui pots fer-ho.",
+          "Triar un primer pas que sigui teu."
+        ],
+        "only_with_routes": true,
+        "gains_end": "Aquest curs no resol res en set passes ni et diu què has de pensar. Cada persona tria què vol cuidar."
+      }
   ],
 
   "course_common": {
