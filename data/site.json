@@ -270,7 +270,8 @@
         "slug definitiu",
         "textos de cada passa",
         "rutes del curs (cap poble)",
-        "foto i il·lustració del curs",
+        "il·lustració del curs",
+        "drets i procedència de la foto (persones generades amb IA: no presentar-les com a participants reals)",
         "nom curt (short)"
       ]
     }
@@ -342,6 +343,7 @@
 
   "mosaic_close": "Comences escoltant i continues caminant: el camí es fa a poc a poc, al teu ritme.",
   "photos": {
+    "comu": {"stem": "curs5_capcalera", "w": 1600, "h": 900, "pos": "50% 50%", "alt": "Un grup de veïns i veïnes reunits a una cantonada del barri; una persona explica alguna cosa i la resta escolta"},
     "centre-administracio": {"stem": "centre-administracio", "w": 2752, "h": 1536, "pos": "50% 50%", "alt": "L'entrada d'un edifici municipal, amb persones que hi arriben caminant o parlen davant la porta"},
     "centre-escola": {"stem": "centre-escola", "w": 2752, "h": 1536, "pos": "50% 50%", "alt": "L'entrada d'una escola del barri, amb un grup d'adults parlant davant la porta"},
     "centre-salut": {"stem": "centre-salut", "w": 2752, "h": 1536, "pos": "50% 50%", "alt": "L'entrada d'un centre de salut del barri, amb gent que hi arriba caminant i una persona asseguda en un banc"},
