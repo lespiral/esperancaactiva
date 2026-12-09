@@ -352,6 +352,7 @@
       "w": 1920,
       "h": 1076,
       "pos": "70% 50%",
+      "pos_m": "70% 30%",
       "alt": "Una persona asseguda a la terrassa d'un bar, amb auriculars, d'esquena; de fons, l'ajuntament"
     },
     "cuidar": {
@@ -359,6 +360,7 @@
       "w": 1920,
       "h": 1122,
       "pos": "50% 60%",
+      "pos_m": "50% 15%",
       "alt": "Un grup de dones caminant juntes per una plaça del barri"
     },
     "mon": {
@@ -469,7 +471,7 @@
   "cities_page": {
     "city_intro": "Rutes a peu per fer el temps de reflexió de cada passa dels cursos de Camins d'Esperança [Activa]. Cada curs té les seves rutes: tria el teu i camina.",
     "independent_note": "Rutes independents. Són una proposta d'Esperança Activa per caminar pel teu compte. Els centres, entitats o equipaments que surten com a punt de sortida, i els seus gestors, no les organitzen ni les recomanen: només són la referència on comença i acaba la ruta. Abans de sortir, valora l'estat del camí, el temps i les teves forces, i camina al teu ritme.",
-    "title": "Ciutats, pobles i comarques",
+    "courses_title": "Tria el teu curs", "title": "Ciutats, pobles i comarques",
     "intro": "Caminar per fer el **temps de reflexió** de cada passa. Hi ha rutes a ciutats i a pobles de moltes comarques: tria el teu curs i on vols caminar.",
     "places_label": "Vés directament al teu poble o ciutat",
     "jump_label": "Salta a",
