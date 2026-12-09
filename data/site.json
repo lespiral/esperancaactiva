@@ -234,6 +234,45 @@
         "explorar quin paper pots tenir dins d'una resposta més col·lectiva i concretar un primer pas realista i coherent amb el que t'importa."
       ],
       "gains_end": "Al final, no necessàriament hauràs resolt el problema que et preocupa. Però pots haver canviat la posició des de la qual t'hi relaciones: amb una mica més d'espai, suport, claredat i possibilitat de resposta."
+    },
+    {
+      "key": "comu",
+      "slug": "el-que-es-de-tots",
+      "anchor": "quan-el-que-es-de-tots",
+      "title": "Quan el que és de tots t'importa",
+      "short": "[PENDENT]",
+      "subtitle": "Un curs en línia per escoltar què t'importa i fer un primer pas, per petit que sigui.",
+      "card": "Allò que cuidem entre tots i t'importa: salut, escola, igualtat, drets de les persones i altres coses teves.",
+      "use": "[PENDENT]",
+      "origin_generic": "[PENDENT]",
+      "passes_lead": "[PENDENT]",
+      "icon": "heart",
+      "soon": true,
+      "disponible": false,
+      "inscripcio": {
+        "ca": "",
+        "es": ""
+      },
+      "for_lead": "[PENDENT]",
+      "for_list": [
+        "[PENDENT]"
+      ],
+      "gains_intro": "[PENDENT]",
+      "gains": [
+        "[PENDENT]"
+      ],
+      "proposta": true,
+      "only_with_routes": true,
+      "pendents": [
+        "textos aprovats (paràgraf d'entrada, És per a tu si…, Què et pot aportar)",
+        "preu i si és gratuït",
+        "data d'obertura",
+        "slug definitiu",
+        "textos de cada passa",
+        "rutes del curs (cap poble)",
+        "foto i il·lustració del curs",
+        "nom curt (short)"
+      ]
     }
   ],
 
@@ -950,7 +989,7 @@
       "Cada curs va acompanyat de **rutes a peu, curtes i amb mapa**, que surten d'entitats, equipaments i espais com aquest. La persona les fa sola i al seu ritme, i així coneix llocs reals on hi ha gent que fa una tasca col·lectiva."
     ],
     "courses_btn": "Veure els cursos",
-    "courses_title": "Els quatre cursos",
+    "courses_title": "Els cursos",
     "nearby": {
       "title": "Troba l'espai més proper a tu",
       "intro": "Fes servir la teva ubicació o escriu una adreça i et mostrem els espais amb ruta, del més proper al més llunyà.",
