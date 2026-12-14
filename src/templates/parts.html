@@ -155,11 +155,11 @@
 </details>
 {%- endmacro %}
 
-{% macro before_walk(bw) -%}
+{% macro before_walk(bw, help=None) -%}
 <aside class="note note--info" aria-labelledby="abans-de-sortir">
   <h2 id="abans-de-sortir" class="note__title">{{ icon('info') }}{{ bw.title }}</h2>
   <p>{{ bw.intro }}</p>
-  {% if bw.help_html %}<p class="note__help"><strong>{{ bw.help_title }}</strong> {{ bw.help_html }}</p>{% endif %}
+  {% set h = help or bw.help_html %}{% if h %}<p class="note__help"><strong>{{ bw.help_title }}</strong> {{ h }}</p>{% endif %}
   <div class="infografia infografia--in">{% include "infografies/infografia-abans-de-sortir.html" %}</div>
   {# La llista, en text, plegada a sota de la infografia #}
   <details class="faq faq--text">

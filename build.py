@@ -197,8 +197,9 @@ for c in site["courses"]:
 # HTML fields (written by us in site.json) are trusted markup
 site["safety_html"] = Markup(site["safety_html"])
 bw = site["before_walk"]
-if bw.get("help_html"):
-    bw["help_html"] = Markup(bw["help_html"])
+for _k in ("help_html", "help_html_fr"):
+    if bw.get(_k):
+        bw[_k] = Markup(bw[_k])
 bw_html = Markup("<p>{}</p><ul class=\"ticks\">{}</ul>").format(
     bw["intro"], Markup("").join(Markup("<li>{}</li>").format(i) for i in bw["list"]))
 fp = site["faq_page"]
@@ -656,6 +657,9 @@ for c in site["cities"] + site.get("territories", []) + site.get("subpages", [])
     city = json.loads((DATA / f"{c.get('file', c['slug'])}.json").read_text(encoding="utf-8"))
     city.setdefault("title", f"Caminar per {city['name']}")
     city["icon"] = c["icon"]
+    # Bloc d'ajuda d'«Abans de sortir»: el 061 és només de Catalunya i el 024 és d'Espanya; a la Catalunya Nord només hi va el 112
+    if c["slug"] in bw.get("help_fr_slugs", []) and bw.get("help_html_fr"):
+        city["help"] = bw["help_html_fr"]
     city["kind"] = "territory" if is_territory else "subpage" if is_subpage else "city"
     if C15 and city["kind"] == "territory":   # Canvi 18 · Fase B: el tipus de lloc de sortida de les rutes de territori (si en tenen) ha de ser del diccionari
         for _b in city["blocks"]:

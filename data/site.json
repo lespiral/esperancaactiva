@@ -326,6 +326,8 @@
     "intro": "Caminar és una proposta, no una obligació. Si avui no és el dia, també pots fer la pràctica en un lloc tranquil.",
     "help_title": "Camins no és teràpia ni un servei d'urgències.",
     "help_html": "Són cursos i rutes gratuïts per acompanyar-te, i no substitueixen l'atenció sanitària. Si estàs passant un moment molt difícil, parla amb el teu CAP o truca al <a href=\"tel:061\">061</a>. Si penses en fer-te mal, truca al <a href=\"tel:024\">024</a>. En una emergència, al <a href=\"tel:112\">112</a>.",
+    "help_html_fr": "Són cursos i rutes gratuïts per acompanyar-te, i no substitueixen l'atenció sanitària. En una emergència, truca al <a href=\"tel:112\">112</a>.",
+    "help_fr_slugs": ["catalunya-nord"],
     "list_title": "Presta atenció",
     "list": [
       "Consulta el mapa i comprova que l'itinerari s'adapta a les teves possibilitats.",
