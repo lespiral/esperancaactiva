@@ -197,6 +197,8 @@ for c in site["courses"]:
 # HTML fields (written by us in site.json) are trusted markup
 site["safety_html"] = Markup(site["safety_html"])
 bw = site["before_walk"]
+if bw.get("help_html"):
+    bw["help_html"] = Markup(bw["help_html"])
 bw_html = Markup("<p>{}</p><ul class=\"ticks\">{}</ul>").format(
     bw["intro"], Markup("").join(Markup("<li>{}</li>").format(i) for i in bw["list"]))
 fp = site["faq_page"]
@@ -554,6 +556,41 @@ def flatten_city_block(b, parts):
                 m["title"] = f"{t} · mapa {done[t]} de {cnt[t]}"
 
 
+ROUTE_FACTS = site.get("route_facts")
+FACTS_MISSING = collections.Counter()
+
+
+def route_facts(city, b):
+    """Fitxa de ruta (14/12/2026): cada ruta porta, en text HTML, les dades que els cercadors i els assistents d'IA han de poder llegir
+    sense obrir el mapa: lloc, desnivell, accessibilitat i per a qui és. Només es mostra el que la ruta té de debò (camps «ascent» i «access»
+    de data/*.json): res no se suposa ni s'inventa. «Per a qui és» surt del camp «use» del curs (data/site.json › courses).
+    Les rutes que encara no tenen desnivell o accessibilitat es compten i el build ho diu al final."""
+    F = ROUTE_FACTS
+    if not F:
+        return
+    course = b["course"]
+    use = (course.get("use") or "").strip()
+    for_whom = ""
+    if use:
+        use = use[:1].lower() + use[1:] if not use[:2].isupper() else use
+        for_whom = F["for_fmt"].format(title=course["title"], use=use)
+    for p in b["parts"]:
+        for g in p["groups"]:
+            for s in (g.get("sections") or [g]):
+                for r in s["routes"]:
+                    rows = []
+                    if city["kind"] == "city":
+                        rows.append(("city", F["labels"]["city"], city["name"]))
+                    for k in ("ascent", "access"):
+                        if r.get(k):
+                            rows.append((k, F["labels"][k], r[k]))
+                        else:
+                            FACTS_MISSING[k] += 1
+                    if for_whom:
+                        rows.append(("for", F["labels"]["for"], for_whom))
+                    r["facts"] = rows
+
+
 C15 = site.get("c15")
 
 
@@ -669,6 +706,7 @@ for c in site["cities"] + site.get("territories", []) + site.get("subpages", [])
             flatten_city_block(b, parts)
             if C15:
                 c15_block(city, b)
+        route_facts(city, b)
         b["groups"] = [g for p in parts for g in p["groups"]]
         b["total"] = total
         BLOCK_TOTALS[(city["slug"], key)] = total
@@ -1315,3 +1353,5 @@ _pend = sorted(str(f.relative_to(OUT)) for f in OUT.rglob("*.html") if "[PENDENT
 if _pend:
     print(f"ATENCIÓ: [PENDENT] visible a {len(_pend)} pàgina(es) generades (no es poden publicar així): {', '.join(_pend[:6])}")
 print(f"Fet: {len(cities)} ciutats, {len(territories)} territoris, {n_routes} rutes, {sum(len(g['maps']) for c in cities + territories for b in c['blocks'] for g in b['groups'])} mapes. adreça={SITE_URL} cercadors={'no' if NOINDEX else 'sí'}")
+if ROUTE_FACTS:
+    print(f"Fitxa de ruta: {FACTS_MISSING['ascent']} rutes encara sense «desnivell» i {FACTS_MISSING['access']} sense «accessibilitat» (no es mostren; les ha de lliurar el projecte de Rutes).")
