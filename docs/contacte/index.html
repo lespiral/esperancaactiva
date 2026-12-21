@@ -14,7 +14,7 @@
   <meta property="og:description" content="Escriu-nos amb els teus dubtes sobre els cursos i les rutes a peu de Camins d&#39;Esperança [Activa].">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ca_ES">
-<link rel="icon" type="image/png" sizes="48x48" href="../assets/img/favicon-48.png"><link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">  <link rel="stylesheet" href="../assets/site.css?v=1797858071">
+<link rel="icon" type="image/png" sizes="48x48" href="../assets/img/favicon-48.png"><link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">  <link rel="stylesheet" href="../assets/site.css?v=1797861078">
   <meta property="og:image" content="https://xn--esperanaactiva-mjb.cat/assets/og/og-camins-portada.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -57,7 +57,7 @@
     <h2 id="h-form">Escriu-nos</h2>
     <form id="cform" method="post" novalidate hidden data-endpoint="https://script.google.com/macros/s/AKfycbxgur7xJoMUv-9Jwinsni7uSuyHP4H1lC4OxiOut9XwwBOqQ4YNQrHbRWMqbeY-ZMGM/exec"
       data-phone="672 86 32 02" data-phone-tel="+34672863202" data-email="esperanza.activa@elarasocial.com"
-      data-texts="{&#34;dades&#34;: &#34;Revisa els camps marcats.&#34;, &#34;err_email&#34;: &#34;Escriu un correu v\u00e0lid, com nom@exemple.cat.&#34;, &#34;err_message&#34;: &#34;Escriu el missatge.&#34;, &#34;err_name&#34;: &#34;Escriu el teu nom.&#34;, &#34;fail&#34;: &#34;Ara mateix no hem pogut enviar el missatge. El teu text continua aqu\u00ed. Truca\u0027ns al {phone} o escriu-nos a {email}.&#34;, &#34;limit&#34;: &#34;Hem rebut massa enviaments seguits. Torna-ho a provar d\u0027aqu\u00ed a una estona o truca\u0027ns al {phone}.&#34;, &#34;ok&#34;: &#34;Missatge enviat. T\u0027hem enviat un correu de confirmaci\u00f3 a {sender}. Si no el veus, mira la carpeta de correu brossa.&#34;, &#34;privacitat&#34;: &#34;Marca la casella de privacitat per poder enviar.&#34;, &#34;sending&#34;: &#34;Enviant\u2026&#34;}">
+      data-texts="{&#34;dades&#34;: &#34;Revisa els camps marcats.&#34;, &#34;err_email&#34;: &#34;Escriu un correu v\u00e0lid, com nom@exemple.cat.&#34;, &#34;err_message&#34;: &#34;Escriu el missatge.&#34;, &#34;err_name&#34;: &#34;Escriu el teu nom.&#34;, &#34;err_phone&#34;: &#34;Escriu el teu tel\u00e8fon.&#34;, &#34;err_phone_bad&#34;: &#34;Escriu un tel\u00e8fon v\u00e0lid, amb un m\u00ednim de 9 xifres.&#34;, &#34;fail&#34;: &#34;Ara mateix no hem pogut enviar el missatge. El teu text continua aqu\u00ed. Truca\u0027ns al {phone} o escriu-nos a {email}.&#34;, &#34;limit&#34;: &#34;Hem rebut massa enviaments seguits. Torna-ho a provar d\u0027aqu\u00ed a una estona o truca\u0027ns al {phone}.&#34;, &#34;ok&#34;: &#34;Missatge enviat. T\u0027hem enviat un correu de confirmaci\u00f3 a {sender}. Si no el veus, mira la carpeta de correu brossa.&#34;, &#34;privacitat&#34;: &#34;Marca la casella de privacitat per poder enviar.&#34;, &#34;sending&#34;: &#34;Enviant\u2026&#34;}">
       <p>Deixa&#39;ns el teu missatge i et respondrem per correu.</p>
       <input type="hidden" name="web" value="esperancaactiva.cat">
       <input type="hidden" name="lang" value="ca">
@@ -75,8 +75,10 @@
         <p class="cform__err" id="cf-email-err" hidden></p>
       </div>
       <div class="cform__field">
-        <label for="cf-telefon">Telèfon <span class="cform__opt">(opcional)</span></label>
-        <input id="cf-telefon" name="telefon" type="tel" autocomplete="tel">
+        <label for="cf-telefon">Telèfon</label>
+        <p class="cform__help" id="cf-telefon-help">Per si cal trucar-te per respondre&#39;t.</p>
+        <input id="cf-telefon" name="telefon" type="tel" autocomplete="tel" aria-describedby="cf-telefon-help" required>
+        <p class="cform__err" id="cf-telefon-err" hidden></p>
       </div>
       <div class="cform__field">
         <label for="cf-missatge">Missatge</label>
@@ -163,6 +165,6 @@
     </div>
   </div>
 
-  <script src="../assets/site.js?v=1797858071" defer></script>
+  <script src="../assets/site.js?v=1797861078" defer></script>
 </body>
 </html>

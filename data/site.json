@@ -1142,6 +1142,7 @@
     "name": "Nom",
     "email": "Correu electrònic",
     "phone": "Telèfon",
+    "phone_help": "Per si cal trucar-te per respondre't.",
     "optional": "(opcional)",
     "message": "Missatge",
     "send": "Envia el missatge",
@@ -1155,6 +1156,8 @@
       "limit": "Hem rebut massa enviaments seguits. Torna-ho a provar d'aquí a una estona o truca'ns al {phone}.",
       "fail": "Ara mateix no hem pogut enviar el missatge. El teu text continua aquí. Truca'ns al {phone} o escriu-nos a {email}.",
       "err_name": "Escriu el teu nom.",
+      "err_phone": "Escriu el teu telèfon.",
+      "err_phone_bad": "Escriu un telèfon vàlid, amb un mínim de 9 xifres.",
       "err_email": "Escriu un correu vàlid, com nom@exemple.cat.",
       "err_message": "Escriu el missatge."
     }
