@@ -318,7 +318,7 @@
     "walk_intro": "Tria la teva ciutat o el teu poble i fes el **temps de reflexió** de cada passa en una de les rutes. Si encara no hi ha rutes a prop teu, pots caminar pels voltants de casa o per un lloc tranquil."
   },
 
-  "safety_html": "Si en algun moment necessites que algú t'acompanyi, a L'Espiral hi ha psicòlegs i terapeutes que et poden atendre, presencialment i en línia. Truca'ns al <a href=\"tel:+34626626127\">626 626 127</a> o escriu-nos a <a href=\"mailto:lespiral@lespiral.cat\">lespiral@lespiral.cat</a>. Si estàs passant un moment molt difícil, parla amb el teu CAP o truca al <a href=\"tel:061\">061</a>. Si penses en fer-te mal, truca al <a href=\"tel:024\">024</a>. En una emergència, al <a href=\"tel:112\">112</a>.",
+  "safety_html": "Si en algun moment necessites que algú t'acompanyi, a L'Espiral hi ha psicòlegs i terapeutes que et poden atendre, presencialment i en línia. Truca'ns al <a href=\"tel:+34626627124\">626 627 124</a> o escriu-nos a <a href=\"mailto:lespiral@lespiral.cat\">lespiral@lespiral.cat</a>. Si estàs passant un moment molt difícil, parla amb el teu CAP o truca al <a href=\"tel:061\">061</a>. Si penses en fer-te mal, truca al <a href=\"tel:024\">024</a>. En una emergència, al <a href=\"tel:112\">112</a>.",
 
   "read_route_title": "Com llegir una ruta",
 
@@ -423,7 +423,7 @@
     ],
     "faq": [
       ["És realment gratuït?", "Sí. Només t'has de donar d'alta a la plataforma dels cursos. Guardarem les teves dades per enviar-te futures comunicacions, i sempre te'n podràs donar de baixa."],
-      ["I si necessito acompanyament?", "Si en algun moment necessites que algú t'acompanyi, a L'Espiral hi ha psicòlegs i terapeutes que et poden atendre, presencialment i en línia: <a href=\"tel:+34626626127\">626 626 127</a> · <a href=\"mailto:lespiral@lespiral.cat\">lespiral@lespiral.cat</a>. Si estàs passant un moment molt difícil, parla amb el teu CAP o truca al <a href=\"tel:061\">061</a>. Si penses en fer-te mal, truca al <a href=\"tel:024\">024</a>. En una emergència, al <a href=\"tel:112\">112</a>."],
+      ["I si necessito acompanyament?", "Si en algun moment necessites que algú t'acompanyi, a L'Espiral hi ha psicòlegs i terapeutes que et poden atendre, presencialment i en línia: <a href=\"tel:+34626627124\">626 627 124</a> · <a href=\"mailto:lespiral@lespiral.cat\">lespiral@lespiral.cat</a>. Si estàs passant un moment molt difícil, parla amb el teu CAP o truca al <a href=\"tel:061\">061</a>. Si penses en fer-te mal, truca al <a href=\"tel:024\">024</a>. En una emergència, al <a href=\"tel:112\">112</a>."],
       ["He de tenir experiència prèvia?", "No. Les pràctiques estan pensades perquè siguin accessibles i progressives."],
       ["Hi ha rutes de tots els cursos a totes les ciutats i pobles?", "Encara no. Les rutes es pensen per a cada curs i n'anem afegint. Si al teu poble o a la teva ciutat encara no n'hi ha del teu curs, pots fer la caminada a prop de casa o en un lloc tranquil."],
       ["On visc encara no hi ha rutes. Puc fer el curs?", "És clar. Pots fer el temps de reflexió en una passejada a prop de casa o en un lloc tranquil."],
@@ -455,7 +455,7 @@
     },
     "therapy": {
       "title": "Si necessites acompanyament",
-      "text": "Aquest camí és un curs vivencial de pràctiques i reflexió. Si en algun moment necessites que algú t'acompanyi, a L'Espiral hi ha psicòlegs i terapeutes que et poden atendre, presencialment i en línia. Truca'ns al <a href=\"tel:+34626626127\">626 626 127</a> o escriu-nos a <a href=\"mailto:lespiral@lespiral.cat\">lespiral@lespiral.cat</a>.",
+      "text": "Aquest camí és un curs vivencial de pràctiques i reflexió. Si en algun moment necessites que algú t'acompanyi, a L'Espiral hi ha psicòlegs i terapeutes que et poden atendre, presencialment i en línia. Truca'ns al <a href=\"tel:+34626627124\">626 627 124</a> o escriu-nos a <a href=\"mailto:lespiral@lespiral.cat\">lespiral@lespiral.cat</a>.",
       "crisis": "Si estàs passant un moment molt difícil, parla amb el teu CAP o truca:",
       "phones": [["061", "CAP · salut"], ["024", "si penses en fer-te mal"], ["112", "emergència"]]
     },
@@ -843,7 +843,7 @@
         "title": "Sobre els cursos",
         "items": [
           ["He de tenir experiència prèvia?", "No. Les pràctiques estan pensades perquè siguin accessibles i progressives."],
-          ["I si necessito acompanyament?", "Si en algun moment necessites que algú t'acompanyi, a L'Espiral hi ha psicòlegs i terapeutes que et poden atendre, presencialment i en línia: <a href=\"tel:+34626626127\">626 626 127</a> · <a href=\"mailto:lespiral@lespiral.cat\">lespiral@lespiral.cat</a>. Si estàs passant un moment molt difícil, parla amb el teu CAP o truca al <a href=\"tel:061\">061</a>. Si penses en fer-te mal, truca al <a href=\"tel:024\">024</a>. En una emergència, al <a href=\"tel:112\">112</a>."],
+          ["I si necessito acompanyament?", "Si en algun moment necessites que algú t'acompanyi, a L'Espiral hi ha psicòlegs i terapeutes que et poden atendre, presencialment i en línia: <a href=\"tel:+34626627124\">626 627 124</a> · <a href=\"mailto:lespiral@lespiral.cat\">lespiral@lespiral.cat</a>. Si estàs passant un moment molt difícil, parla amb el teu CAP o truca al <a href=\"tel:061\">061</a>. Si penses en fer-te mal, truca al <a href=\"tel:024\">024</a>. En una emergència, al <a href=\"tel:112\">112</a>."],
           ["I si em preocupa desbordar-me emocionalment?", "És una preocupació habitual. El curs està plantejat com un espai segur i respectuós on tu marques el ritme: pots parar, respirar o deixar-ho quan ho necessitis. Si estàs en un moment especialment sensible, ens ho pots comentar abans i ho valorem plegats."],
           ["És realment gratuït?", "Sí. Només t'has de donar d'alta a la plataforma dels cursos. Guardarem les teves dades per enviar-te futures comunicacions, i sempre te'n podràs donar de baixa."],
           ["Quant dura un curs?", "Són 7 passes, i les pots fer en 7 dies o al teu ritme. Cada passa té tres moments: una pràctica guiada d'uns 15 minuts, un temps de reflexió caminant en una de les rutes i un moment de tancament."],
