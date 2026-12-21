@@ -987,8 +987,7 @@ env.globals.update(c15_L=(site_t["c15"]["L"] if C15 else None), icon=icon, miler
 # CONTACTE_PREVIA=1 el genera igualment per ensenyar-lo (amb noindex i un text provisional). Aquesta sortida no es puja mai.
 CF = dict(site["contact_form"])
 CF_PREVIEW = os.environ.get("CONTACTE_PREVIA") == "1"
-CF_ON = bool(CF["endpoint"] and CF["privacy_html"]) or CF_PREVIEW
-_cf_privacy = CF["privacy_html"] or "Text de privacitat PENDENT (el prepara «Protecció de dades»)."
+CF_ON = bool(CF["endpoint"] and CF["published_on"]) or CF_PREVIEW
 if CF_PREVIEW:
     CF["endpoint"] = CF["endpoint"] or "https://previa.invalid/formulari"
 env.globals["contact_on"] = CF_ON
@@ -1173,7 +1172,7 @@ render("courses.html", "cursos", section="cursos", page_title="Els cursos", cp=s
 render("cities.html", "ciutats", section="ciutats", page_title=site_t["cities_page"]["title"], cp=site_t["cities_page"])
 render("faq.html", "preguntes", section="preguntes", page_title="Preguntes", fp=fp)
 if CF_ON:
-    render("contact.html", CF["slug"], section="contacte", page_title=CF["title"], page_description=CF["description"], cf=CF, cf_privacy=Markup(_cf_privacy), noindex=NOINDEX or CF_PREVIEW, nositemap=CF_PREVIEW)
+    render("contact.html", CF["slug"], section="contacte", page_title=CF["title"], page_description=CF["description"], cf=CF, cf_label=Markup(CF["privacy_label"]), cf_note=Markup(CF["privacy_note"]), noindex=NOINDEX or CF_PREVIEW, nositemap=CF_PREVIEW)
 hp = site["health_page"]
 hp["safety_html"] = Markup(hp["safety_html"])
 ep = site["edu_page"]
@@ -1218,6 +1217,15 @@ _legal = json.loads((DATA / "legal.json").read_text(encoding="utf-8"))
 _school = _legal.get("school_privacy_url", "")
 _school_html = (f'<a href="{_school}" target="_blank" rel="noopener">política de privacitat de l\'escola en línia</a>' if _school
                 else "[Per confirmar: enllaç de la política de privacitat de l'escola en línia]")
+# Formulari actiu: la política de privacitat canvia alhora (data/contacte-privacitat.json)
+if CF_ON:
+    _cfp = json.loads((DATA / "contacte-privacitat.json").read_text(encoding="utf-8"))
+    _pp = _legal["pages"][_cfp["page"]]
+    for _old, _new in _cfp["changes"]:
+        if _pp["html"].count(_old) != 1:
+            raise SystemExit("La política de privacitat ha canviat i no hi trobo: " + _old[:80])
+        _pp["html"] = _pp["html"].replace(_old, _new)
+    _pp["updated"] = CF["published_on"] or ("[fecha de publicación]" if CF["lang"] == "es" else "[data de publicació]")
 for _slug, _p in _legal["pages"].items():
     _body = _p["html"].replace("{{root}}", "../").replace("{{updated}}", _p.get("updated", _legal["updated"])).replace("{{school}}", _school_html)
     render("legal.html", _slug, section="legal", page_title=_p["title"], page_description=_p["desc"], lp={"title": _p["title"], "body": Markup(_body)})

@@ -1,0 +1,22 @@
+{
+ "_nota": "Canvis a la política que es publiquen junts amb el formulari (textos de «Protecció de dades», 21/12/2026). build.py els aplica només si el formulari és actiu.",
+ "page": "politica-de-privacitat",
+ "changes": [
+  [
+   "<h2 id=\"llista-d-espera\">",
+   "<h2 id=\"formulari-de-contacte\">Formulari de contacte</h2>\n<p>Si ens escrius amb el formulari d'aquesta web, recollim el teu nom, el teu correu, el telèfon (només si el vols posar) i el missatge. Amb el missatge també s'envien dades tècniques: la web, l'idioma, la pàgina des d'on escrius i els segons que has trigat a enviar-lo. Aquestes últimes també serveixen per frenar el correu brossa.</p>\n<p>Fem servir aquestes dades només per respondre't, perquè ens ho demanes (article 6.1.b del RGPD). Enviar el formulari no t'apunta a cap llista d'enviaments.</p>\n<p>El formulari funciona amb Google Apps Script, un servei de Google: quan l'envies, el teu navegador es connecta a Google. Ens arriba un correu amb el teu missatge i tu en reps un d'automàtic de confirmació. El formulari no desa el missatge en cap base de dades: queda als correus. Guardem aquest missatge el mateix temps que les altres consultes (vegeu «Quan ens contactes»).</p>\n<p><strong>Informació per correu.</strong> Si marques la casella, fem servir el teu nom i el teu correu per enviar-te informació de cursos i activitats de L'Espiral - Elara Social. Ho fem perquè hi consents (article 6.1.a del RGPD i article 21 de la LSSI). És voluntari. Et pots donar de baixa quan vulguis responent BAIXA o escrivint a <a href=\"mailto:lespiral@lespiral.cat\">lespiral@lespiral.cat</a>. Guardem el teu correu a la llista fins que et donis de baixa.</p>\n<h2 id=\"llista-d-espera\">"
+  ],
+  [
+   "Guardem la conversa mentre duri la relació amb tu i fins a un any després d'haver-la acabat; passat aquest temps, l'esborrem.",
+   "Si la consulta no porta a cap altra relació, guardem la conversa com a màxim dos anys des de l'últim missatge. Si hi ha relació, mentre duri i fins a un any després d'haver-la acabat. Passat aquest temps, l'esborrem."
+  ],
+  [
+   "Aquesta web no recull cap dada.",
+   "Amb aquest botó, la web no recull cap dada."
+  ],
+  [
+   "Google (correu i mapes)",
+   "Google (correu, formulari de contacte i mapes)"
+  ]
+ ]
+}
