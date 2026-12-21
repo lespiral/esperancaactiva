@@ -1125,6 +1125,37 @@
       ["centres-educatius", "https://elarasocial.com/entitats/camins/#escoles"]
     ]
   },
+  "contact_form": {
+    "endpoint": "",
+    "privacy_html": "",
+    "slug": "contacte",
+    "web": "esperancaactiva.cat",
+    "lang": "ca",
+    "title": "Contacte",
+    "description": "Escriu-nos amb els teus dubtes sobre els cursos i les rutes a peu de Camins d'Esperança [Activa].",
+    "lead": "Dubtes sobre els cursos i les rutes de Camins d'Esperança [Activa].",
+    "form_title": "Escriu-nos",
+    "intro": "Deixa'ns el teu missatge i et respondrem per correu.",
+    "name": "Nom",
+    "email": "Correu electrònic",
+    "phone": "Telèfon",
+    "optional": "(opcional)",
+    "message": "Missatge",
+    "send": "Envia el missatge",
+    "direct_title": "Telèfon i correu",
+    "link": "Formulari de contacte",
+    "msg": {
+      "sending": "Enviant…",
+      "ok": "Missatge enviat. T'hem enviat un correu de confirmació a {sender}. Si no el veus, mira la carpeta de correu brossa.",
+      "dades": "Revisa els camps marcats.",
+      "privacitat": "Marca la casella de privacitat per poder enviar.",
+      "limit": "Hem rebut massa enviaments seguits. Torna-ho a provar d'aquí a una estona o truca'ns al {phone}.",
+      "fail": "Ara mateix no hem pogut enviar el missatge. El teu text continua aquí. Truca'ns al {phone} o escriu-nos a {email}.",
+      "err_name": "Escriu el teu nom.",
+      "err_email": "Escriu un correu vàlid, com nom@exemple.cat.",
+      "err_message": "Escriu el missatge."
+    }
+  },
   "consent": {
       "text": "Si acceptes, veuràs aquí els mapes de Google My Maps: el teu navegador es connectarà a Google (rep la teva IP i pot fer servir galetes). Si no, pots seguir cada ruta amb el seu enllaç de Wikiloc, quan n'hi ha.",
       "link": "Política de galetes",
