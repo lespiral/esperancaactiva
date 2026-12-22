@@ -38,7 +38,7 @@
     "entities_external": true,
     "entities_note": "s'obre a Elara Social",
     "entities_section": "entitats",
-    "notify": "Avisa'm quan s'obri"
+    "contact": "Contacte"
   },
 
   "waitlist": {
@@ -1147,7 +1147,16 @@
     "optional": "(opcional)",
     "message": "Missatge",
     "send": "Envia el missatge",
-    "direct_title": "Telèfon i correu",
+        "direct_title": "Altres maneres d'escriure'ns",
+    "quick_call": "Truca",
+    "quick_wa": "WhatsApp",
+    "quick_mail": "Correu",
+    "way_call": "Truca'ns",
+    "way_wa": "WhatsApp",
+    "way_mail": "Correu",
+    "faq_html": "Un dubte ràpid? Potser ja és a les <a href=\"../preguntes/\">preguntes freqüents</a>.",
+    "ent_before": "Sou una entitat?",
+    "ent_link": "Mireu què us proposem.",
     "link": "Formulari de contacte",
     "msg": {
       "sending": "Enviant…",
