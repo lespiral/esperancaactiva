@@ -1125,6 +1125,29 @@
       ["centres-educatius", "https://elarasocial.com/entitats/camins/#escoles"]
     ]
   },
+  "newsletter": {
+    "_nota": "Bloc de butlletí (28/12/2026), al final de /cursos/ i /preguntes/. Textos del document «Butlletí a les altres webs» del Gestor de disseny. L'alta a Brevo és la de contact_form.brevo_url (un sol lloc). Res de Brevo es carrega abans de prémer el botó.",
+    "kicker": "Butlletí",
+    "title": "Vols que t'avisem quan hi hagi coses noves?",
+    "text": "T'enviem articles i activitats per correu, com a màxim un cop a la setmana. Pots donar-te de baixa quan vulguis.",
+    "email": "Correu electrònic",
+    "check": "Vull rebre per correu el butlletí de L'Espiral - Elara Social, amb articles i activitats (com a màxim un correu a la setmana).",
+    "button": "Apunta'm al butlletí",
+    "legal": "Responsable: Aleix Boronat Monfort. Fem servir el teu correu només per enviar-te el butlletí, amb l'eina Brevo, perquè hi consents. Pots donar-te de baixa des de cada correu i exercir els teus drets a lespiral@lespiral.cat.",
+    "privacy_slug": "politica-de-privacitat",
+    "privacy_link": "Política de privacitat",
+    "nojs": "Apunta't al butlletí ↗",
+    "msg": {
+      "sending": "Enviant…",
+      "done_title": "Falta un pas: confirma l'alta des del teu correu",
+      "done_text": "Obre el correu de confirmació que enviem a {correu}. Fins que no el confirmis, no rebràs el butlletí. Pot trigar uns minuts. Mira també la carpeta de correu brossa.",
+      "done_link": "Si no arriba, apunta't des d'aquest enllaç ↗",
+      "err_email": "Escriu un correu vàlid, com ara nom@exemple.com.",
+      "err_check": "Marca la casella per poder apuntar-te.",
+      "fail": "No hem pogut enviar-ho. Torna-ho a provar o",
+      "fail_link": "apunta't des d'aquest enllaç ↗"
+    }
+  },
   "contact_form": {
     "endpoint": "https://script.google.com/macros/s/AKfycbxgur7xJoMUv-9Jwinsni7uSuyHP4H1lC4OxiOut9XwwBOqQ4YNQrHbRWMqbeY-ZMGM/exec",
     "published_on": "28 de desembre de 2026",
