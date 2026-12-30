@@ -1118,12 +1118,13 @@
     "title": "Vols que t'avisem quan hi hagi coses noves?",
     "text": "T'enviem articles i activitats per correu, com a màxim un cop a la setmana. Pots donar-te de baixa quan vulguis.",
     "courses_title": "Vols saber quan s'obren els cursos?",
-    "courses_text": "Apunta't al butlletí: els avisarem per allà. També rebràs articles i activitats, com a màxim un correu a la setmana.",
+    "courses_text": "Apunta't al butlletí: rebràs articles i activitats, com a màxim un correu a la setmana. També t'avisarem quan s'obrin els cursos.",
     "email": "Correu electrònic",
     "check": "Vull rebre per correu el butlletí de L'Espiral - Elara Social, amb articles i activitats (com a màxim un correu a la setmana).",
     "button": "Apunta'm al butlletí",
     "legal": "Responsable: Aleix Boronat Monfort. Fem servir el teu correu només per enviar-te el butlletí, amb l'eina Brevo, perquè hi consents. Pots donar-te de baixa des de cada correu i exercir els teus drets a lespiral@lespiral.cat.",
     "privacy_slug": "politica-de-privacitat",
+    "privacy_anchor": "butlleti",
     "privacy_link": "Política de privacitat",
     "nojs": "Apunta't al butlletí ↗",
     "msg": {
@@ -1139,7 +1140,7 @@
   },
   "contact_form": {
     "endpoint": "https://script.google.com/macros/s/AKfycbxgur7xJoMUv-9Jwinsni7uSuyHP4H1lC4OxiOut9XwwBOqQ4YNQrHbRWMqbeY-ZMGM/exec",
-    "published_on": "28 de desembre de 2026",
+    "published_on": "30 de desembre de 2026",
     "paused": false,
     "privacy_label": "He llegit i accepto la <a href=\"../politica-de-privacitat/\" target=\"_blank\" rel=\"noopener\">política de privacitat</a>.",
     "newsletter_label": "Vull rebre per correu el butlletí de L'Espiral - Elara Social, amb articles i activitats (com a màxim un correu a la setmana).",

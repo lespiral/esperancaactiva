@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% from "parts.html" import course_cards, art, mosaic, course_cards_art, course_cards_photo, photo, num, stat_icon, faq_item, place_nav, nearby, therapy_box %}
 {% block content %}
-{# Mentre algun curs sigui «Properament» (soon), el primer botó porta a les rutes i el segon a la llista d'espera; si cap ho és, tornen els textos de sempre (h.hero_actions.open) #}
+{# Mentre algun curs sigui «Properament» (soon), el primer botó porta a les rutes i el segon al butlletí; si cap ho és, tornen els textos de sempre (h.hero_actions.open) #}
 {% set soon = site.courses|selectattr('soon')|list|length > 0 %}
 {% set pt = place_tree() %}
 <section class="hero hero--photo">
