@@ -41,19 +41,6 @@
     "contact": "Contacte"
   },
 
-  "waitlist": {
-    "mode": "mailto",
-    "action": "",
-    "title": "T'avisem quan s'obri el primer curs",
-    "field": "El teu correu electrònic",
-    "button": "Avisa'm quan s'obri",
-    "note": "Només farem servir el teu correu per avisar-te quan s'obri el primer curs. Pots donar-te de baixa quan vulguis, escrivint-nos.",
-    "privacy": "Més informació: <a href=\"/politica-de-privacitat/#llista-d-espera\">política de privacitat</a>.",
-    "opening_label": "Data d'obertura del primer curs:",
-    "opening": "",
-    "subject": "Avisa'm quan s'obri el primer curs",
-    "subject_course": "Avisa'm quan s'obri el curs: {curs}"
-  },
 
   "cities": [
     {"slug": "barcelona", "name": "Barcelona", "region": "Barcelonès", "icon": "buildings"},
@@ -1126,10 +1113,12 @@
     ]
   },
   "newsletter": {
-    "_nota": "Bloc de butlletí (28/12/2026), al final de /cursos/ i /preguntes/. Textos del document «Butlletí a les altres webs» del Gestor de disseny. L'alta a Brevo és la de contact_form.brevo_url (un sol lloc). Res de Brevo es carrega abans de prémer el botó.",
+    "_nota": "Bloc de butlletí (28/12/2026; courses_title i courses_text, 30/12/2026, per a la portada, els cursos i les zones), al final de /cursos/ i /preguntes/. Textos del document «Butlletí a les altres webs» del Gestor de disseny. L'alta a Brevo és la de contact_form.brevo_url (un sol lloc). Res de Brevo es carrega abans de prémer el botó.",
     "kicker": "Butlletí",
     "title": "Vols que t'avisem quan hi hagi coses noves?",
     "text": "T'enviem articles i activitats per correu, com a màxim un cop a la setmana. Pots donar-te de baixa quan vulguis.",
+    "courses_title": "Vols saber quan s'obren els cursos?",
+    "courses_text": "Apunta't al butlletí: els avisarem per allà. També rebràs articles i activitats, com a màxim un correu a la setmana.",
     "email": "Correu electrònic",
     "check": "Vull rebre per correu el butlletí de L'Espiral - Elara Social, amb articles i activitats (com a màxim un correu a la setmana).",
     "button": "Apunta'm al butlletí",
