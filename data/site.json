@@ -3,7 +3,25 @@
   "verification": {"google": "h4ECeaDCx3SAjxoMcayTBGuZhsOsLyoph1QB5ATHgbM"},
   "og_image": {
     "carpeta": "assets/og/",
-    "default": "hero"
+    "default": "hero",
+    "v2": {
+      "": "og-camins-portada-v2-ca.jpg",
+      "cursos": "og-camins-cursos-v2-ca.jpg",
+      "benvinguda": "og-camins-benvinguda-v2-ca.jpg",
+      "preguntes": "og-camins-preguntes-v2-ca.jpg",
+      "contacte": "og-camins-contacte-v2-ca.jpg",
+      "centres-colaboradors": "og-camins-centres-colaboradors-v2-ca.jpg",
+      "ciutats": "og-camins-ciutats-v2-ca.jpg",
+      "rutes-centres-educatius": "og-camins-rutes-centres-educatius-v2-ca.jpg",
+      "accio-climatica": "og-camins-accio-climatica-v2-ca.jpg",
+      "cura-collectiva": "og-camins-cura-collectiva-v2-ca.jpg",
+      "el-que-es-de-tots": "og-camins-el-que-es-de-tots-v2-ca.jpg",
+      "malestar-emocional": "og-camins-malestar-emocional-v2-ca.jpg",
+      "sostenir-la-vida": "og-camins-sostenir-la-vida-v2-ca.jpg",
+      "avis-legal": "og-camins-portada-v2-ca.jpg",
+      "politica-de-privacitat": "og-camins-portada-v2-ca.jpg",
+      "politica-de-galetes": "og-camins-portada-v2-ca.jpg"
+    }
   },
   "publish": {
     "url": "https://xn--esperanaactiva-mjb.cat/",
